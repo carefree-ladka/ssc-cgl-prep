@@ -1,0 +1,701 @@
+---
+sidebar_position: 16
+---
+
+# Simple & Compound Interest (साधारण और चक्रवृद्धि ब्याज)
+
+**Level:** Beginner to Intermediate · **Exam:** SSC CGL · **Language:** Hindi + English
+
+## Table of Contents (विषय सूची)
+
+1. [Exam weightage and priority](#1-exam-weightage-and-priority)
+2. [What is interest?](#2-what-is-interest-बयज-कय-ह)
+3. [Simple interest](#3-simple-interest-सधरण-बयज) 🔥
+4. [Compound interest](#4-compound-interest-चकरवदध-बयज) 🔥
+5. [Difference between CI and SI](#5-difference-between-ci-and-si-ci-si-क-अतर) 🔥
+6. [Percentage (ratio) method](#6-percentage-ratio-method-परतशत-वध) 🔥
+7. [Instalments](#7-instalments-कसत)
+8. [Population growth and depreciation](#8-population-growth-and-depreciation-जनसखय-वदध-और-मलय-हरस)
+9. [Key SSC concepts](#9-key-ssc-concepts-महतवपरण-अवधरणए) 🔥
+10. [Shortcuts and tricks](#10-shortcuts-and-tricks-शरटकट)
+11. [SSC CGL exam-style samples](#11-ssc-cgl-exam-style-samples)
+12. [Practice test](#12-practice-test)
+13. [Common mistakes](#13-common-mistakes-समनय-गलतय)
+14. [Quick revision: formula sheet](#14-quick-revision-formula-sheet)
+15. [Study plan and resources](#15-study-plan-and-resources)
+
+🔥 = learn these first
+
+---
+
+## 1. Exam weightage and priority
+
+| Tier | Reported figure |
+|---|---|
+| Tier 1 | About **1–2** questions, easy to moderate |
+| Tier 2 | About **3–5** questions, moderate, often mixed with ratio or percentage |
+
+These are estimates from coaching sites and previous-year analysis, not official SSC figures. Sources give different ranges (some give 3–4 or 4–5 for Tier 2), and the count changes from shift to shift. Check the latest notice on ssc.gov.in.
+
+:::tip सबसे ज़रूरी (Most important)
+This chapter is **short and scoring**. Learn the **SI formula**, the **CI amount formula**, the **CI − SI difference for 2 and 3 years**, and the **percentage (ratio) method**. Then practise **half-yearly compounding**, **instalments** and **population growth**.
+:::
+
+---
+
+## 2. What is interest? (ब्याज क्या है?)
+
+**Interest** is the extra money paid for using borrowed money. The borrower pays it, and the lender earns it.
+
+**ब्याज वह अतिरिक्त राशि है जो उधार ली गई राशि के उपयोग के बदले दी जाती है।**
+
+| Term | Meaning | Hindi |
+|---|---|---|
+| Principal (P) | Money borrowed or lent at the start | मूलधन |
+| Rate (R) | Interest per 100 per year (% p.a.) | दर |
+| Time (T) | Duration, in years | समय |
+| Simple Interest (SI) | Interest on the **principal only** | साधारण ब्याज |
+| Compound Interest (CI) | Interest on principal **plus earlier interest** | चक्रवृद्धि ब्याज |
+| Amount (A) | Principal + Interest | मिश्रधन |
+
+```text
+Amount = Principal + Interest
+```
+
+**Time conversions:**
+
+| Time | In years |
+|---|---|
+| 6 months | 1/2 |
+| 3 months | 1/4 |
+| 8 months | 2/3 |
+| 73 days | 1/5 (365 days = 1 year) |
+
+---
+
+## 3. Simple interest (साधारण ब्याज)
+
+```text
+SI = (P × R × T) / 100
+A  = P + SI = P × (1 + RT/100)
+```
+
+SI is the **same every year**, because it is always on the original principal.
+
+**Example 1:** SI on ₹5000 at 10% for 2 years.
+
+```text
+SI = 5000 × 10 × 2 / 100 = ₹1000
+Amount = ₹6000
+```
+
+**Example 2:** SI on ₹8000 at 7.5% for 3 years.
+
+```text
+SI = 8000 × 7.5 × 3 / 100 = ₹1800
+```
+
+### 3.1 Finding P, R or T
+
+```text
+P = (SI × 100) / (R × T)
+R = (SI × 100) / (P × T)
+T = (SI × 100) / (P × R)
+```
+
+| Find | Example | Working |
+|---|---|---|
+| Rate | ₹4000 becomes ₹5000 in 5 years | SI = 1000, R = 1000 × 100 / (4000 × 5) = **5%** |
+| Time | P = ₹2500, R = 8%, SI = ₹600 | T = 600 × 100 / (2500 × 8) = **3 years** |
+| Principal | SI = ₹900, R = 6%, T = 3 years | P = 900 × 100 / (6 × 3) = **₹5000** |
+
+### 3.2 Sum becomes n times
+
+```text
+Rate R = (n − 1) × 100 / T
+Time T = (n − 1) × 100 / R
+```
+
+**Example:** A sum doubles in 8 years at SI.
+
+```text
+R = (2 − 1) × 100 / 8 = 12.5% p.a.
+It becomes 3 times in 16 years, and 4 times in 24 years
+```
+
+**Rule:** if a sum becomes 2 times in T years at SI, it becomes **n times in (n − 1) × T years**.
+
+### 3.3 Borrowing and lending
+
+**Example:** A man borrows ₹10,000 at 6% SI and lends it at 8% SI. Gain in 3 years?
+
+```text
+Gain per year = 10,000 × (8 − 6)/100 = ₹200
+Gain in 3 years = ₹600
+```
+
+---
+
+## 4. Compound interest (चक्रवृद्धि ब्याज)
+
+In CI, the interest of each period is **added to the principal** and earns interest next period.
+
+```text
+A  = P × (1 + R/100)^T
+CI = A − P
+```
+
+**Example 1:** CI on ₹10,000 at 10% for 2 years.
+
+```text
+A = 10,000 × (1.1)² = 10,000 × 1.21 = ₹12,100
+CI = ₹2,100        (SI would be ₹2,000)
+```
+
+**Example 2:** ₹8000 at 5% for 2 years.
+
+```text
+A = 8000 × 1.05 × 1.05 = 8000 × 1.1025 = ₹8,820
+CI = ₹820
+```
+
+### 4.1 Different rates in different years
+
+If the rates are R₁, R₂, R₃ for successive years:
+
+```text
+A = P × (1 + R₁/100)(1 + R₂/100)(1 + R₃/100)
+```
+
+**Example:** ₹5000 for 2 years at 10% in year 1 and 20% in year 2.
+
+```text
+A = 5000 × 1.1 × 1.2 = ₹6,600
+```
+
+### 4.2 Half-yearly and quarterly compounding
+
+| Compounding | Rate per period | Number of periods |
+|---|---|---|
+| Yearly | R | T |
+| Half-yearly | R/2 | 2T |
+| Quarterly | R/4 | 4T |
+
+```text
+Half-yearly:  A = P × (1 + R/200)^(2T)
+Quarterly:    A = P × (1 + R/400)^(4T)
+```
+
+**Example 1 (half-yearly):** ₹20,000 at 10% p.a. for 1 year.
+
+```text
+Rate per half-year = 5%, periods = 2
+A = 20,000 × 1.05 × 1.05 = 20,000 × 1.1025 = ₹22,050
+CI = ₹2,050
+```
+
+**Example 2 (quarterly):** ₹10,000 at 8% p.a. for 6 months.
+
+```text
+Rate per quarter = 2%, periods = 2
+A = 10,000 × 1.02 × 1.02 = ₹10,404
+CI = ₹404
+```
+
+### 4.3 Time with a fraction of a year
+
+For **annual** compounding, compound for the whole years and use **SI for the fraction**.
+
+**Example:** ₹20,000 at 10% p.a. for 1½ years, compounded annually.
+
+```text
+After 1 year: 20,000 × 1.1 = 22,000
+Next ½ year at SI: 22,000 × (1 + 10/200) = 22,000 × 1.05 = ₹23,100
+CI = ₹3,100
+```
+
+:::caution Trap
+In half-yearly or quarterly questions, **halve or quarter the rate**, and **double or quadruple the time**. Doing only one of the two is the most common mistake.
+:::
+
+---
+
+## 5. Difference between CI and SI (CI − SI का अंतर)
+
+| Years | CI − SI |
+|---|---|
+| 1 year | **0** (they are equal) |
+| 2 years | P × (R/100)² |
+| 3 years | P × (R/100)² × (3 + R/100) |
+
+**Example 1:** P = ₹5000, R = 10%, T = 2 years.
+
+```text
+CI − SI = 5000 × (0.1)² = ₹50
+Check: CI = 5000 × 0.21 = 1050, SI = 1000, difference = 50 ✓
+```
+
+**Example 2 (3 years):** P = ₹1000, R = 10%.
+
+```text
+CI − SI = 1000 × 0.01 × 3.1 = ₹31
+Check: CI = 331, SI = 300 ✓
+```
+
+**Example 3 (finding P):** The difference between CI and SI for 2 years at 20% is ₹72.
+
+```text
+P × (0.2)² = 72
+P = 72 / 0.04 = ₹1800
+```
+
+### Finding the rate from SI and CI for 2 years
+
+```text
+CI − SI = (SI for 1 year) × R/100
+R = (CI − SI) × 200 / SI(2 years)
+```
+
+**Example:** SI for 2 years is ₹600 and CI for 2 years is ₹630.
+
+```text
+R = (630 − 600) × 200 / 600 = 10%
+P = 600 × 100 / (10 × 2) = ₹3000
+```
+
+---
+
+## 6. Percentage (ratio) method (प्रतिशत विधि)
+
+Convert the rate into a **fraction**. Then use whole-number "units" and avoid decimals.
+
+| Rate | Fraction | Multiplier each year |
+|---|---|---|
+| 5% | 1/20 | 21/20 |
+| 10% | 1/10 | 11/10 |
+| 12.5% | 1/8 | 9/8 |
+| 20% | 1/5 | 6/5 |
+| 25% | 1/4 | 5/4 |
+| 33⅓% | 1/3 | 4/3 |
+| 50% | 1/2 | 3/2 |
+
+**Example 1:** ₹8000 at 12.5% for 2 years.
+
+```text
+A = 8000 × (9/8) × (9/8) = 8000 × 81/64 = ₹10,125
+CI = ₹2,125
+```
+
+**Example 2:** ₹1250 at 20% for 3 years.
+
+```text
+A = 1250 × (6/5)³ = 1250 × 216/125 = ₹2,160
+CI = ₹910
+```
+
+### 10% at a glance
+
+| Years | Amount from 1000 units |
+|---|---|
+| 1 | 1100 |
+| 2 | 1210 |
+| 3 | 1331 |
+
+**Choose the principal in the form 10ⁿ** (10, 100, 1000), so the amounts are whole numbers.
+
+### Compound interest: n-fold growth
+
+If a sum becomes **2 times in T years** under CI:
+
+```text
+It becomes 4 times in 2T years, 8 times in 3T years
+```
+
+**Example:** A sum doubles in 5 years at CI, so it becomes 8 times in 15 years.
+
+If a sum becomes **4 times in 2 years** under CI, then (1 + r)² = 4, so **r = 100%**.
+
+:::tip SSC Tip
+When the principal is not given, **assume a convenient principal** such as 100, 1000 or the LCM of the denominators. The answer in ratio or percentage does not change.
+:::
+
+---
+
+## 7. Instalments (किस्तें)
+
+A loan repaid in **equal yearly instalments**. Each instalment is brought back to **today's value** by dividing by (1 + R/100) once for each year it is paid later.
+
+```text
+Loan = x/(1 + r) + x/(1 + r)² + x/(1 + r)³ + …
+(where r = R/100 and x = instalment)
+```
+
+**Example 1 (2 years):** Two equal yearly instalments of ₹1,210 at 10% CI. Find the sum borrowed.
+
+```text
+1210 / 1.1  = 1100
+1210 / 1.21 = 1000
+Sum = ₹2,100
+```
+
+**Example 2 (3 years):** Three equal yearly instalments of ₹1,331 at 10% CI.
+
+```text
+1331 / 1.1   = 1210
+1331 / 1.21  = 1100
+1331 / 1.331 = 1000
+Sum = ₹3,310
+```
+
+**Example 3 (finding the instalment):** A loan of ₹2,100 is repaid in two equal yearly instalments at 10% CI. Find each instalment.
+
+```text
+Let the instalment be x
+x/1.1 + x/1.21 = 2100
+(1.1x + x)/1.21 = 2100
+2.1x = 2100 × 1.21
+x = 1000 × 1.21 = ₹1,210
+```
+
+---
+
+## 8. Population growth and depreciation (जनसंख्या वृद्धि और मूल्य ह्रास)
+
+These use the **CI formula**.
+
+```text
+Growth:        P × (1 + r/100)^n
+Depreciation:  P × (1 − r/100)^n
+```
+
+**Example 1 (growth):** A town of 50,000 grows 10% a year. Population after 2 years?
+
+```text
+50,000 × 1.1 × 1.1 = 60,500
+```
+
+**Example 2 (depreciation):** A machine of ₹40,000 loses 10% of its value each year. Value after 2 years?
+
+```text
+40,000 × 0.9 × 0.9 = ₹32,400
+```
+
+**Example 3 (different rates):** A population of 25,000 grows 10% and then 20%.
+
+```text
+25,000 × 1.1 × 1.2 = 33,000
+Net increase = 10 + 20 + (10 × 20)/100 = 32%
+```
+
+**Example 4 (reverse):** A population is 13,310 after 3 years of 10% growth. Earlier population?
+
+```text
+13,310 ÷ 1.331 = 10,000
+```
+
+---
+
+## 9. Key SSC concepts (महत्वपूर्ण अवधारणाएँ)
+
+### 9.1 CI is more than SI only after year 1
+
+For the first year, CI = SI. For every later year, **CI is larger** because it includes interest on interest.
+
+### 9.2 Effective annual rate
+
+If interest is compounded more than once a year, the **effective rate** is higher than the stated rate.
+
+```text
+Effective rate = (1 + R/(100n))^n − 1
+```
+
+**Example:** 20% p.a. compounded half-yearly.
+
+```text
+(1.1)² − 1 = 0.21 → 21% effective
+```
+
+### 9.3 Two successive rates
+
+```text
+Net rate = r₁ + r₂ + (r₁ × r₂)/100
+10% and 20% → 10 + 20 + 2 = 32%
+```
+
+### 9.4 Mixed SI and CI information
+
+**Example:** SI for 3 years is ₹1,500 and CI for 2 years is ₹1,050 at the same rate. Find the rate.
+
+```text
+SI per year = 1500 ÷ 3 = ₹500
+SI for 2 years = ₹1,000
+CI − SI = 1050 − 1000 = ₹50
+50 = 500 × R/100 → R = 10%
+P = 500 × 100 / 10 = ₹5,000
+```
+
+### 9.5 Rule of 72 (an estimate only)
+
+For CI, the years to double ≈ 72 ÷ R. At 8%, that is about 9 years. Use this only to estimate and check options, not for exact answers.
+
+### 9.6 When to use which formula
+
+| If the question says | Use |
+|---|---|
+| "Simple interest", or no mention of compounding | SI formula |
+| "Compound interest", "interest on interest" | CI formula |
+| "Half-yearly", "quarterly" | R and T adjusted |
+| "Difference of CI and SI" | Difference formulas |
+| "Equal instalments" | Present-value method |
+| "Population", "value depreciates" | Growth or fall by a fixed percentage |
+
+---
+
+## 10. Shortcuts and tricks (शॉर्टकट)
+
+| Trick | Use |
+|---|---|
+| CI − SI for 2 years = P × (R/100)² | Direct difference |
+| 3-year difference = P × (R/100)² × (3 + R/100) | Direct difference |
+| Rate as a fraction (10% = 1/10) | Ratio method |
+| Take P as 10ⁿ, 5ⁿ or a power of the denominator | Whole-number amounts |
+| n times in (n − 1)T years (SI) | Doubling and tripling |
+| Doubles in T years (CI): 4 times in 2T | CI multiples |
+| Half-yearly: R/2 and 2T | Frequency |
+| Successive rates: a + b + ab/100 | Two-year effective rate |
+| Year 1: CI = SI | Skip the first year |
+| Check against the **options** | Options are far apart |
+
+:::tip SSC Tip
+For a CI question on 2 years, **SI is the easy part**. Compute SI first, then add the **interest on interest**, which is SI(1 year) × R/100.
+:::
+
+---
+
+## 11. SSC CGL exam-style samples
+
+These are written in the style of common SSC CGL SI and CI question types (direct amount, difference, doubling, half-yearly), not copied from specific papers. Practise real previous-year papers from the official source as well.
+
+**P1.** Find the SI on ₹6000 at 5% for 4 years.
+
+<details>
+<summary>Answer</summary>
+
+**₹1,200** (6000 × 5 × 4 ÷ 100).
+</details>
+
+**P2.** Find the CI on ₹12,500 at 8% for 2 years.
+
+<details>
+<summary>Answer</summary>
+
+**₹2,080** (12,500 × 1.1664 = 14,580, so CI = 14,580 − 12,500).
+</details>
+
+**P3.** Find the difference between CI and SI on ₹8000 at 5% for 2 years.
+
+<details>
+<summary>Answer</summary>
+
+**₹20** (8000 × 0.0025).
+</details>
+
+**P4.** A sum becomes double in 8 years at SI. In how many years does it become 4 times?
+
+<details>
+<summary>Answer</summary>
+
+**24 years** ((4 − 1) × 8).
+</details>
+
+**P5.** Find the CI on ₹20,000 at 10% p.a. for 1 year, compounded half-yearly.
+
+<details>
+<summary>Answer</summary>
+
+**₹2,050** (20,000 × 1.1025 = 22,050).
+</details>
+
+---
+
+## 12. Practice test
+
+Try without a calculator. Aim for about **60 seconds per question**.
+
+### Level 1 (Beginner)
+
+**Q1.** SI on ₹2000 at 5% for 3 years?  (A) ₹100  (B) ₹200  (C) ₹300  (D) ₹400
+
+**Q2.** Amount on ₹5000 at 10% SI for 2 years?  (A) ₹5,500  (B) ₹6,000  (C) ₹6,050  (D) ₹6,500
+
+**Q3.** CI on ₹1000 at 10% for 2 years?  (A) ₹200  (B) ₹210  (C) ₹220  (D) ₹100
+
+**Q4.** Amount on ₹10,000 at 10% CI for 2 years?  (A) ₹12,000  (B) ₹12,100  (C) ₹12,200  (D) ₹11,000
+
+**Q5.** ₹4000 becomes ₹5000 in 5 years at SI. Rate?  (A) 4%  (B) 5%  (C) 6%  (D) 10%
+
+**Q6.** P = ₹2500, R = 8%, SI = ₹600. Time?  (A) 2 years  (B) 3 years  (C) 4 years  (D) 5 years
+
+**Q7.** For the first year, CI compared with SI is:  (A) the same  (B) double  (C) half  (D) zero
+
+**Q8.** For half-yearly compounding at 12% p.a. for 1 year, the rate per period and number of periods are:  (A) 12%, 1  (B) 6%, 2  (C) 3%, 4  (D) 6%, 1
+
+**Q9.** Difference between CI and SI for 2 years on ₹1000 at 10%?  (A) ₹5  (B) ₹10  (C) ₹20  (D) ₹100
+
+**Q10.** A population of 20,000 grows 10% in a year. After 1 year?  (A) 21,000  (B) 22,000  (C) 22,200  (D) 24,000
+
+<details>
+<summary>Answers</summary>
+
+1. **(C)** 2000 × 5 × 3 ÷ 100 = 300
+2. **(B)** SI = 1000, amount = 6000
+3. **(B)** 1000 × 0.21 = 210
+4. **(B)** 10,000 × 1.21 = 12,100
+5. **(B)** 1000 × 100 ÷ (4000 × 5) = 5%
+6. **(B)** 600 × 100 ÷ (2500 × 8) = 3 years
+7. **(A)** the same
+8. **(B)** R/2 = 6%, periods = 2
+9. **(B)** 1000 × 0.01 = 10
+10. **(B)** 20,000 × 1.1 = 22,000
+</details>
+
+### Level 2 (Intermediate)
+
+**Q11.** CI on ₹8000 at 5% for 2 years?  (A) ₹800  (B) ₹820  (C) ₹840  (D) ₹900
+
+**Q12.** Difference between CI and SI for 2 years on ₹5000 at 10%?  (A) ₹25  (B) ₹50  (C) ₹100  (D) ₹150
+
+**Q13.** The difference between CI and SI for 2 years at 20% is ₹72. The sum is:  (A) ₹1,500  (B) ₹1,800  (C) ₹2,000  (D) ₹3,600
+
+**Q14.** A sum doubles in 8 years at SI. It triples in:  (A) 12 years  (B) 16 years  (C) 20 years  (D) 24 years
+
+**Q15.** A sum doubles in 10 years at SI. The rate is:  (A) 5%  (B) 8%  (C) 10%  (D) 12.5%
+
+**Q16.** Amount on ₹1250 at 20% CI for 3 years?  (A) ₹2,000  (B) ₹2,160  (C) ₹2,200  (D) ₹2,250
+
+**Q17.** Amount on ₹20,000 at 10% p.a. for 1 year, compounded half-yearly?  (A) ₹22,000  (B) ₹22,050  (C) ₹22,100  (D) ₹22,200
+
+**Q18.** Two equal yearly instalments of ₹1,210 at 10% CI repay a loan of:  (A) ₹2,000  (B) ₹2,100  (C) ₹2,200  (D) ₹2,420
+
+**Q19.** A machine of ₹40,000 loses 10% of its value each year. Value after 2 years?  (A) ₹32,000  (B) ₹32,400  (C) ₹33,000  (D) ₹36,000
+
+**Q20.** Net effect of successive yearly rates of 10% and 20%?  (A) 30%  (B) 32%  (C) 34%  (D) 35%
+
+<details>
+<summary>Answers</summary>
+
+11. **(B)** 8000 × 1.1025 = 8820, so CI = 820
+12. **(B)** 5000 × 0.01 = 50
+13. **(B)** P × 0.04 = 72, so P = 1800
+14. **(B)** (3 − 1) × 8 = 16 years
+15. **(C)** 100 ÷ 10 = 10%
+16. **(B)** 1250 × 216/125 = 2160
+17. **(B)** 20,000 × 1.05 × 1.05 = 22,050
+18. **(B)** 1100 + 1000 = 2100
+19. **(B)** 40,000 × 0.81 = 32,400
+20. **(B)** 10 + 20 + 2 = 32%
+</details>
+
+### Level 3 (SSC exam level)
+
+**Q21.** SI for 2 years is ₹600 and CI for 2 years is ₹630. Find the rate and the sum.
+
+**Q22.** A sum becomes 4 times in 2 years at CI. Find the rate.
+
+**Q23.** A sum doubles in 5 years at CI. In how many years does it become 8 times?
+
+**Q24.** Three equal yearly instalments of ₹1,331 at 10% CI repay what sum?
+
+**Q25.** Find the CI on ₹20,000 at 10% p.a. for 1½ years, compounded annually.
+
+**Q26.** A population is 13,310 after 3 years of 10% yearly growth. What was it 3 years ago?
+
+**Q27.** A man borrows ₹10,000 at 6% SI and lends it at 8% SI. Find his gain in 3 years.
+
+**Q28.** Find the effective annual rate for 20% p.a. compounded half-yearly.
+
+**Q29.** SI for 3 years is ₹1,500 and CI for 2 years is ₹1,050 at the same rate. Find the rate.
+
+<details>
+<summary>Answers</summary>
+
+21. **10% and ₹3,000**
+22. **100%**
+23. **15 years**
+24. **₹3,310**
+25. **₹3,100** (amount ₹23,100)
+26. **10,000**
+27. **₹600**
+28. **21%**
+29. **10%**
+</details>
+
+---
+
+## 13. Common mistakes (सामान्य गलतियाँ)
+
+- ❌ Using the **CI formula for an SI question** (or the reverse). ✅ Look for "simple" or "compound".
+- ❌ Forgetting to **subtract P** to get CI. ✅ CI = A − P.
+- ❌ Not changing R and T for **half-yearly or quarterly** compounding. ✅ Halve or quarter R, double or quadruple T.
+- ❌ Writing months as months. ✅ Convert time into **years** (6 months = 1/2).
+- ❌ Taking the CI − SI formula for **2 years** in a 3-year question. ✅ Use the 3-year formula.
+- ❌ Treating **year 1** as having a CI − SI difference. ✅ It is zero.
+- ❌ Adding **rates** for effective growth. ✅ Use a + b + ab/100.
+- ❌ Using SI for **n-fold** problems under CI. ✅ Under CI, doubling repeats: 2, 4, 8 in T, 2T, 3T.
+- ❌ Calculating instalments without **discounting** each one. ✅ Divide each instalment by (1 + r) for each year of waiting.
+- ❌ Taking **depreciation** as growth. ✅ Use (1 − r/100).
+
+---
+
+## 14. Quick revision: formula sheet
+
+| Concept | Formula |
+|---|---|
+| Simple interest | SI = PRT / 100 |
+| Amount (SI) | A = P × (1 + RT/100) |
+| Principal | P = SI × 100 / (R × T) |
+| Rate | R = SI × 100 / (P × T) |
+| Time | T = SI × 100 / (P × R) |
+| n times (SI) | R = (n − 1) × 100 / T |
+| Amount (CI, yearly) | A = P × (1 + R/100)^T |
+| Compound interest | CI = A − P |
+| Half-yearly | A = P × (1 + R/200)^(2T) |
+| Quarterly | A = P × (1 + R/400)^(4T) |
+| CI − SI (2 years) | P × (R/100)² |
+| CI − SI (3 years) | P × (R/100)² × (3 + R/100) |
+| Rate from CI − SI (2 years) | R = (CI − SI) × 200 / SI(2 years) |
+| Effective rate | (1 + R/(100n))^n − 1 |
+| Successive rates | r₁ + r₂ + r₁r₂/100 |
+| Instalments | Sum of x/(1 + r)^k |
+| Growth and depreciation | P × (1 ± r/100)^n |
+
+---
+
+## 15. Study plan and resources
+
+| Step | Topic |
+|---|---|
+| 1 | SI formula, finding P, R, T and n-fold problems |
+| 2 | CI formula (yearly) and the ratio method |
+| 3 | Half-yearly and quarterly compounding, fractional time |
+| 4 | CI − SI difference and mixed SI/CI questions |
+| 5 | Instalments, population and depreciation, then timed PYQs |
+
+**Daily practice target:**
+
+- 10 questions on SI and direct CI.
+- 10 questions on difference, half-yearly and instalments.
+- 10 mixed questions, then revise the formula sheet for 10 minutes.
+
+**Next chapter:** Profit, Loss & Discount (लाभ, हानि और छूट).
+
+- [Complete Maths Guide](/docs/tutorial-basics/maths)
+- [Study Resources: YouTube Playlists](/docs/study-resources)
+- **Free guide:** SATHEE (IIT Kanpur) SSC Simple and Compound Interest guide
+- **Practice:** Physics Wallah SSC CGL SI and CI page (percentage, ratio and formula methods), Oliveboard SI and CI questions PDF, Testbook SSC CGL SI and CI questions
+- **Books:** Rakesh Yadav 7300+ Questions, KD Campus module, Abhinay Sharma Maths
+- **Official syllabus:** ssc.gov.in
+
+---
+
+**Last Updated:** December 2026

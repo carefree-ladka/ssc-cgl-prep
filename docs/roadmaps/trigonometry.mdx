@@ -1,0 +1,771 @@
+---
+sidebar_position: 15
+---
+
+# Trigonometry (त्रिकोणमिति)
+
+**Level:** Beginner to Intermediate · **Exam:** SSC CGL · **Language:** Hindi + English
+
+## Table of Contents (विषय सूची)
+
+1. [Exam weightage and priority](#1-exam-weightage-and-priority)
+2. [What is trigonometry?](#2-what-is-trigonometry-तरकणमत-कय-ह)
+3. [Ratios and standard values](#3-ratios-and-standard-values-अनपत-और-मनक-मन) 🔥
+4. [Complementary angles, degrees and radians](#4-complementary-angles-degrees-and-radians-परक-कण-डगर-और-रडयन)
+5. [Standard identities](#5-standard-identities-मनक-सरवसमकए) 🔥
+6. [Simplification and value putting](#6-simplification-and-value-putting-सरलकरण-और-मन-रखन) 🔥
+7. [Algebraic-trigonometric patterns](#7-algebraic-trigonometric-patterns-बजय-तरकणमतय-परतरप) 🔥
+8. [Maximum and minimum values](#8-maximum-and-minimum-values-अधकतम-और-नयनतम-मन)
+9. [Heights and distances](#9-heights-and-distances-ऊचई-और-दर) 🔥
+10. [Key SSC concepts](#10-key-ssc-concepts-महतवपरण-अवधरणए) 🔥
+11. [Shortcuts and tricks](#11-shortcuts-and-tricks-शरटकट)
+12. [SSC CGL exam-style samples](#12-ssc-cgl-exam-style-samples)
+13. [Practice test](#13-practice-test)
+14. [Common mistakes](#14-common-mistakes-समनय-गलतय)
+15. [Quick revision: formula sheet](#15-quick-revision-formula-sheet)
+16. [Study plan and resources](#16-study-plan-and-resources)
+
+🔥 = learn these first
+
+---
+
+## 1. Exam weightage and priority
+
+| Tier | Reported figure |
+|---|---|
+| Tier 1 | About **2–5** questions (sources range from 1–3 to 3–5), easy to moderate |
+| Tier 2 | About **7–10** questions, moderate to high, with height and distance questions becoming more frequent |
+
+These are estimates from coaching sites and previous-year analysis, not official SSC figures. Different sources give different ranges, and the count changes from shift to shift. Check the latest notice on ssc.gov.in.
+
+:::tip सबसे ज़रूरी (Most important)
+Trigonometry is **formula-based and scoring**. Memorize the **standard-value table (0°, 30°, 45°, 60°, 90°)**, the **three Pythagorean identities** and the **complementary-angle rules**. Tier 1 is mostly values and identities. Tier 2 adds **height and distance**, **algebraic patterns** and **maximum and minimum** questions.
+:::
+
+---
+
+## 2. What is trigonometry? (त्रिकोणमिति क्या है?)
+
+**Trigonometry** studies the relations between the **angles** and **sides** of a **right-angled triangle**.
+
+**त्रिकोणमिति में समकोण त्रिभुज की भुजाओं और कोणों के बीच संबंध पढ़े जाते हैं।**
+
+In a right triangle with angle θ:
+
+| Side | Name | Hindi |
+|---|---|---|
+| Opposite to θ | Perpendicular (P) | लंब |
+| Next to θ (not the longest) | Base (B) | आधार |
+| Opposite the right angle | Hypotenuse (H) | कर्ण |
+
+```text
+H² = P² + B²
+```
+
+| Term | Meaning | Hindi |
+|---|---|---|
+| Ratio | A comparison of two sides | अनुपात |
+| Identity | An equation true for all values of θ | सर्वसमिका |
+| Complementary angles | Angles that add to 90° | पूरक कोण |
+| Angle of elevation | Angle looking **up** from the horizontal | उन्नयन कोण |
+| Angle of depression | Angle looking **down** from the horizontal | अवनमन कोण |
+
+---
+
+## 3. Ratios and standard values (अनुपात और मानक मान)
+
+### 3.1 The six ratios
+
+| Ratio | Formula | Reciprocal of |
+|---|---|---|
+| sin θ | P / H | cosec θ |
+| cos θ | B / H | sec θ |
+| tan θ | P / B | cot θ |
+| cosec θ | H / P | sin θ |
+| sec θ | H / B | cos θ |
+| cot θ | B / P | tan θ |
+
+```text
+tan θ = sin θ / cos θ
+cot θ = cos θ / sin θ
+```
+
+### 3.2 Standard values (याद करें)
+
+| θ | 0° | 30° | 45° | 60° | 90° |
+|---|---|---|---|---|---|
+| sin θ | 0 | 1/2 | 1/√2 | √3/2 | 1 |
+| cos θ | 1 | √3/2 | 1/√2 | 1/2 | 0 |
+| tan θ | 0 | 1/√3 | 1 | √3 | not defined |
+| cosec θ | not defined | 2 | √2 | 2/√3 | 1 |
+| sec θ | 1 | 2/√3 | √2 | 2 | not defined |
+| cot θ | not defined | √3 | 1 | 1/√3 | 0 |
+
+**Memory trick for sin:** write √0/2, √1/2, √2/2, √3/2, √4/2 for 0°, 30°, 45°, 60°, 90°. That gives 0, 1/2, 1/√2, √3/2, 1. The **cos** row is the same list in **reverse order**.
+
+### 3.3 Finding ratios from a given ratio
+
+Draw the right triangle, find the third side by Pythagoras, then read the ratios.
+
+**Example 1:** sin θ = 5/13. Find cos θ and tan θ.
+
+```text
+P = 5, H = 13, so B = √(169 − 25) = 12
+cos θ = 12/13
+tan θ = 5/12
+```
+
+**Example 2:** tan θ = 3/4. Find sin θ + cos θ.
+
+```text
+P = 3, B = 4, H = 5
+sin θ = 3/5, cos θ = 4/5
+sin θ + cos θ = 7/5
+```
+
+**Pythagorean triples to memorize:** (3, 4, 5), (5, 12, 13), (8, 15, 17), (7, 24, 25), (20, 21, 29). Their multiples also work.
+
+:::caution Trap
+tan 90° and cot 0° are **not defined**. Do not write them as 0 or 1.
+:::
+
+---
+
+## 4. Complementary angles, degrees and radians (पूरक कोण, डिग्री और रेडियन)
+
+### 4.1 Complementary angles (θ and 90° − θ)
+
+| Ratio of (90° − θ) | Equals |
+|---|---|
+| sin (90° − θ) | cos θ |
+| cos (90° − θ) | sin θ |
+| tan (90° − θ) | cot θ |
+| cot (90° − θ) | tan θ |
+| sec (90° − θ) | cosec θ |
+| cosec (90° − θ) | sec θ |
+
+**Example 1:** sin 25° ÷ cos 65° = sin 25° ÷ sin 25° = **1**.
+
+**Example 2:** sin² 20° + sin² 70° = sin² 20° + cos² 20° = **1**.
+
+**Example 3:** tan 10° × tan 20° × tan 45° × tan 70° × tan 80°
+
+```text
+tan 10° × tan 80° = tan 10° × cot 10° = 1
+tan 20° × tan 70° = 1
+tan 45° = 1
+Product = 1
+```
+
+### 4.2 Angles beyond 90° (extra, mostly for Tier 2)
+
+```text
+sin (180° − θ) =  sin θ        cos (180° − θ) = −cos θ
+sin (90° + θ)  =  cos θ        cos (90° + θ)  = −sin θ
+```
+
+**Example:** sin 120° = sin 60° = √3/2. cos 120° = −cos 60° = −1/2.
+
+### 4.3 Degrees and radians
+
+```text
+π radians = 180°
+1 radian ≈ 57.3°
+Degrees to radians: multiply by π/180
+Radians to degrees: multiply by 180/π
+```
+
+| Degrees | 30° | 45° | 60° | 90° | 180° | 360° |
+|---|---|---|---|---|---|---|
+| Radians | π/6 | π/4 | π/3 | π/2 | π | 2π |
+
+**Example:** 2π/5 radians = (2/5) × 180° = 72°.
+
+---
+
+## 5. Standard identities (मानक सर्वसमिकाएँ)
+
+### 5.1 The three Pythagorean identities
+
+```text
+sin² θ + cos² θ = 1
+1 + tan² θ = sec² θ
+1 + cot² θ = cosec² θ
+```
+
+Useful forms:
+
+```text
+sin² θ = 1 − cos² θ         cos² θ = 1 − sin² θ
+sec² θ − tan² θ = 1          cosec² θ − cot² θ = 1
+(sec θ + tan θ)(sec θ − tan θ) = 1
+(cosec θ + cot θ)(cosec θ − cot θ) = 1
+```
+
+**Example:** sec θ + tan θ = 2. Find sec θ and tan θ.
+
+```text
+sec θ − tan θ = 1/2
+sec θ = (2 + 1/2)/2 = 5/4
+tan θ = (2 − 1/2)/2 = 3/4
+Check: 25/16 − 9/16 = 1 ✓
+```
+
+### 5.2 Sum and double-angle formulas (extra, Tier 2)
+
+These are beyond the core syllabus list but help with values such as 15° and 75°.
+
+```text
+sin (A + B) = sin A cos B + cos A sin B
+cos (A + B) = cos A cos B − sin A sin B
+tan (A + B) = (tan A + tan B) / (1 − tan A tan B)
+
+sin 2θ = 2 sin θ cos θ
+cos 2θ = cos² θ − sin² θ = 1 − 2 sin² θ = 2 cos² θ − 1
+tan 2θ = 2 tan θ / (1 − tan² θ)
+```
+
+**Example:** tan 15° = tan (45° − 30°)
+
+```text
+= (1 − 1/√3)/(1 + 1/√3) = (√3 − 1)/(√3 + 1)
+= (√3 − 1)²/2 = (4 − 2√3)/2 = 2 − √3
+tan 75° = 2 + √3
+```
+
+---
+
+## 6. Simplification and value putting (सरलीकरण और मान रखना)
+
+### 6.1 Direct values
+
+**Example:** (sin 30° + cos 60°) ÷ tan 45°
+
+```text
+(1/2 + 1/2) ÷ 1 = 1
+```
+
+### 6.2 Simplify with identities
+
+**Example 1:** (1 − sin² θ) × sec² θ
+
+```text
+= cos² θ × sec² θ = 1
+```
+
+**Example 2:** sin θ/(1 + cos θ) + (1 + cos θ)/sin θ
+
+```text
+= [sin² θ + (1 + cos θ)²] / [sin θ (1 + cos θ)]
+= [2 + 2 cos θ] / [sin θ (1 + cos θ)]
+= 2/sin θ = 2 cosec θ
+```
+
+**Example 3:** sec θ (1 − sin θ)(sec θ + tan θ)
+
+```text
+sec θ (1 − sin θ) = sec θ − tan θ
+(sec θ − tan θ)(sec θ + tan θ) = 1
+```
+
+### 6.3 Value putting (the fastest SSC method)
+
+When the answer must be an expression, **put a convenient angle** such as 30°, 45° or 90° into the question and into every option. The option that matches is correct.
+
+**Example:** Simplify sin θ/(1 + cos θ) + (1 + cos θ)/sin θ.
+
+```text
+Put θ = 90°: sin = 1, cos = 0
+Value = 1/1 + 1/1 = 2
+Option 2 cosec θ gives 2 × 1 = 2 ✓
+```
+
+:::caution Trap
+Value putting is safe only if you **check all options**. If two options give the same value, try another angle.
+:::
+
+---
+
+## 7. Algebraic-trigonometric patterns (बीजीय-त्रिकोणमितीय प्रतिरूप)
+
+These patterns repeat often in SSC.
+
+### 7.1 sin θ ± cos θ
+
+```text
+If sin θ + cos θ = p:   sin θ cos θ = (p² − 1)/2
+If sin θ − cos θ = q:   sin θ cos θ = (1 − q²)/2
+```
+
+**Example:** sin θ + cos θ = 7/5.
+
+```text
+sin θ cos θ = (49/25 − 1)/2 = (24/25)/2 = 12/25
+```
+
+### 7.2 Powers of sin and cos
+
+```text
+sin⁴ θ + cos⁴ θ = 1 − 2 sin² θ cos² θ
+sin⁶ θ + cos⁶ θ = 1 − 3 sin² θ cos² θ
+tan θ + cot θ    = 1/(sin θ cos θ)
+```
+
+**Example:** sin θ cos θ = 1/4. Find sin⁴ θ + cos⁴ θ.
+
+```text
+= 1 − 2 × (1/16) = 7/8
+```
+
+### 7.3 x + 1/x = 2
+
+```text
+If sin θ + cosec θ = 2  →  sin θ = 1
+If tan θ + cot θ = 2    →  tan θ = 1
+Then any power: sinⁿ θ + cosecⁿ θ = 2, tanⁿ θ + cotⁿ θ = 2
+```
+
+### 7.4 Dividing by cos θ
+
+If tan θ is given, divide the numerator and the denominator by cos θ.
+
+**Example:** tan θ = 2. Find (3 sin θ + cos θ)/(sin θ − cos θ).
+
+```text
+= (3 tan θ + 1)/(tan θ − 1) = (6 + 1)/(2 − 1) = 7
+```
+
+**General result:** if tan θ = a/b, then
+
+```text
+(a sin θ − b cos θ)/(a sin θ + b cos θ) = (a² − b²)/(a² + b²)
+```
+
+### 7.5 a sin θ + b cos θ = c
+
+```text
+(a sin θ + b cos θ)² + (a cos θ − b sin θ)² = a² + b²
+So a cos θ − b sin θ = ± √(a² + b² − c²)
+```
+
+**Example:** 3 sin θ + 4 cos θ = 5. Then 3 cos θ − 4 sin θ = ± √(9 + 16 − 25) = **0**.
+
+---
+
+## 8. Maximum and minimum values (अधिकतम और न्यूनतम मान)
+
+```text
+−1 ≤ sin θ ≤ 1 and −1 ≤ cos θ ≤ 1
+sec θ and cosec θ are never between −1 and 1
+```
+
+| Expression | Maximum | Minimum |
+|---|---|---|
+| a sin θ + b cos θ | √(a² + b²) | −√(a² + b²) |
+| sin θ cos θ | 1/2 | −1/2 |
+| sin² θ + cos² θ | always 1 | always 1 |
+| sec² θ + cosec² θ | none | 4 (at 45°) |
+| tan² θ + cot² θ | none | 2 (at 45°) |
+
+**Example 1:** Maximum of 3 sin θ + 4 cos θ = √(9 + 16) = **5**.
+
+**Example 2:** Minimum of 9 tan² θ + 4 cot² θ (AM–GM: the sum of two positive terms is at least twice the square root of their product).
+
+```text
+≥ 2 × √(9 × 4) = 2 × 6 = 12
+```
+
+---
+
+## 9. Heights and distances (ऊँचाई और दूरी)
+
+```text
+tan θ = Height / Distance
+```
+
+| Term | Meaning |
+|---|---|
+| Line of sight | The line from the eye to the object |
+| Angle of elevation | The angle **above** the horizontal |
+| Angle of depression | The angle **below** the horizontal |
+| Fact | Angle of depression from the top equals the angle of elevation from the bottom (alternate angles) |
+
+Take √3 ≈ 1.73 when a numeric answer is needed.
+
+### 9.1 One angle
+
+**Example 1 (kite):** A 80 m string makes 30° with the ground. Height?
+
+```text
+Height = 80 × sin 30° = 40 m
+```
+
+**Example 2 (tower):** The angle of elevation of the top from a point 30 m from the base is 60°.
+
+```text
+Height = 30 × tan 60° = 30√3 ≈ 51.96 m
+```
+
+**Example 3 (ladder):** A 10 m ladder leans against a wall, making 60° with the ground.
+
+```text
+Height reached = 10 sin 60° = 5√3 ≈ 8.66 m
+Distance of foot from wall = 10 cos 60° = 5 m
+```
+
+**Example 4 (depression):** From the top of a 60 m tower, the angle of depression of a car is 45°.
+
+```text
+Distance of car = 60 ÷ tan 45° = 60 m
+```
+
+**Example 5 (shadow):** The sun's elevation is 60°. A 12 m pole casts a shadow of
+
+```text
+12 ÷ tan 60° = 12/√3 = 4√3 ≈ 6.93 m
+```
+
+| Sun's elevation | Shadow of a pole of height h |
+|---|---|
+| 30° | h√3 |
+| 45° | h |
+| 60° | h/√3 |
+
+### 9.2 Two angles (moving towards or away)
+
+If the angles of elevation are **α (farther point)** and **β (nearer point)**, and the distance between the points is **d**:
+
+```text
+Height h = d / (cot α − cot β)
+```
+
+**Example:** The angle of elevation of the top of a tower is 30°. After walking 20 m towards the foot, it becomes 45°.
+
+```text
+h = 20 / (√3 − 1) = 20(√3 + 1)/2 = 10(√3 + 1) ≈ 27.3 m
+```
+
+**Shortcut for 30° and 60° with distance d:** h = (√3/2) × d
+
+```text
+d = 20 → h = 10√3 ≈ 17.3 m
+```
+
+### 9.3 Tower with a flagstaff
+
+**Example:** A flagstaff stands on a 20 m tower. From a point on the ground, the elevation of the top of the tower is 45° and of the top of the flagstaff is 60°.
+
+```text
+Distance = 20 (since tan 45° = 1)
+Total height = 20 tan 60° = 20√3
+Flagstaff = 20√3 − 20 = 20(√3 − 1) ≈ 14.6 m
+```
+
+### 9.4 Complementary angles
+
+If the angles of elevation of the top of a tower from two points at distances **a** and **b** from its base (on the same line, same side) are **complementary**:
+
+```text
+Height = √(ab)
+```
+
+**Example:** a = 4 m, b = 9 m → height = √36 = **6 m**.
+
+:::tip SSC Tip
+Draw the figure first. Mark the **horizontal line**, the **angle** and the **right angle**. Then write one equation using **tan θ = height/distance**. For two angles, write two equations in the same height h.
+:::
+
+---
+
+## 10. Key SSC concepts (महत्वपूर्ण अवधारणाएँ)
+
+### 10.1 Product and sum patterns
+
+```text
+tan 1° × tan 2° × … × tan 89° = 1
+cos 1° × cos 2° × … × cos 90° = 0     (cos 90° = 0)
+sin² 1° + sin² 2° + … + sin² 89° = 44.5
+```
+
+**Why 44.5?** Pair sin² k° with sin² (90° − k°) = cos² k°. Each of the 44 pairs gives 1, and sin² 45° = 1/2 stays alone.
+
+### 10.2 Angle-sum conditions
+
+```text
+If A + B = 45°:  (1 + tan A)(1 + tan B) = 2
+If A + B = 90°:  tan A × tan B = 1
+If A + B + C = 180°:  tan A + tan B + tan C = tan A × tan B × tan C
+```
+
+**Check (A + B = 45°):** tan (A + B) = 1 gives tan A + tan B = 1 − tan A tan B, so (1 + tan A)(1 + tan B) = 1 + (tan A + tan B) + tan A tan B = 2.
+
+### 10.3 Using sin and cos only
+
+If a question looks confusing, write every ratio in terms of **sin and cos**, simplify, then use sin² + cos² = 1.
+
+### 10.4 Square roots
+
+```text
+√(1 − sin² θ) = cos θ      (for an acute angle)
+√(sec² θ − 1) = tan θ
+```
+
+### 10.5 Choosing a method
+
+| Question type | Best method |
+|---|---|
+| Direct angles (30°, 45°, 60°) | Table of values |
+| Complementary angles | Convert to the same ratio |
+| Expression to simplify | Identities, or value putting |
+| tan θ or sin θ given | Draw the triangle |
+| sin θ + cos θ given | Square it |
+| Height and distance | Figure and tan θ |
+
+---
+
+## 11. Shortcuts and tricks (शॉर्टकट)
+
+| Trick | Use |
+|---|---|
+| √0 to √4 over 2 gives sin values | Standard table |
+| sin and cos tables are reverses | Quick recall |
+| Pythagorean triples (3, 4, 5) etc. | Skip the square root |
+| tan θ × cot θ = 1 and sin θ × cosec θ = 1 | Reciprocal pairs |
+| sin (90° − θ) = cos θ | Complementary angles |
+| Divide by cos θ when tan θ is given | Remove sin and cos |
+| (sin θ + cos θ)² = 1 + 2 sin θ cos θ | Square pattern |
+| Put 45° or 30° into the expression | Value putting |
+| h = (√3/2) d for 30° and 60° | Two-angle height problems |
+| h = √(ab) for complementary angles | Two points on a line |
+
+:::tip SSC Tip
+Spend the first few seconds deciding whether to use the **table**, an **identity**, or **value putting**. Choosing correctly saves more time than fast calculation.
+:::
+
+---
+
+## 12. SSC CGL exam-style samples
+
+These are written in the style of common SSC CGL trigonometry question types (complementary angles, tan θ given, sec θ + tan θ, height and distance), not copied from specific papers. Practise real previous-year papers from the official source as well.
+
+**P1.** Find the value of sin² 25° + sin² 65°.
+
+<details>
+<summary>Answer</summary>
+
+**1** (sin 65° = cos 25°).
+</details>
+
+**P2.** If tan θ = 3/4 (θ acute), find sin θ cos θ.
+
+<details>
+<summary>Answer</summary>
+
+**12/25** (sin θ = 3/5, cos θ = 4/5).
+</details>
+
+**P3.** The angle of elevation of the top of a tower from a point 30 m from its base is 30°. Find the height.
+
+<details>
+<summary>Answer</summary>
+
+**10√3 m ≈ 17.3 m** (30 × tan 30° = 30/√3).
+</details>
+
+**P4.** If sec θ + tan θ = 3, find sec θ.
+
+<details>
+<summary>Answer</summary>
+
+**5/3** (sec θ − tan θ = 1/3, so sec θ = (3 + 1/3)/2).
+</details>
+
+**P5.** If sin θ + cos θ = 7/5, find sin θ cos θ.
+
+<details>
+<summary>Answer</summary>
+
+**12/25** ((49/25 − 1) ÷ 2).
+</details>
+
+---
+
+## 13. Practice test
+
+Try without a calculator. Aim for about **60 seconds per question**.
+
+### Level 1 (Beginner)
+
+**Q1.** sin 30° = ?  (A) √3/2  (B) 1/2  (C) 1/√2  (D) 1
+
+**Q2.** cos 60° = ?  (A) √3/2  (B) 1/√2  (C) 1/2  (D) 0
+
+**Q3.** tan 45° = ?  (A) 0  (B) 1  (C) √3  (D) 1/√3
+
+**Q4.** sin² θ + cos² θ = ?  (A) 0  (B) 1  (C) 2  (D) sin 2θ
+
+**Q5.** sec² θ − tan² θ = ?  (A) 0  (B) 1  (C) −1  (D) 2
+
+**Q6.** sin (90° − θ) = ?  (A) sin θ  (B) cos θ  (C) tan θ  (D) sec θ
+
+**Q7.** If sin θ = 3/5 (θ acute), cos θ = ?  (A) 3/4  (B) 4/5  (C) 5/4  (D) 5/3
+
+**Q8.** tan 30° × tan 60° = ?  (A) 0  (B) 1  (C) √3  (D) 1/√3
+
+**Q9.** 60° in radians is:  (A) π/6  (B) π/4  (C) π/3  (D) π/2
+
+**Q10.** sin 45° × cos 45° = ?  (A) 1/2  (B) 1/√2  (C) 1  (D) √2
+
+<details>
+<summary>Answers</summary>
+
+1. **(B)** 1/2
+2. **(C)** 1/2
+3. **(B)** 1
+4. **(B)** 1
+5. **(B)** 1
+6. **(B)** cos θ
+7. **(B)** 3-4-5 triangle
+8. **(B)** (1/√3) × √3 = 1
+9. **(C)** 60 × π/180 = π/3
+10. **(A)** (1/√2) × (1/√2) = 1/2
+</details>
+
+### Level 2 (Intermediate)
+
+**Q11.** sin² 30° + cos² 60° + tan² 45° = ?  (A) 1  (B) 3/2  (C) 2  (D) 5/4
+
+**Q12.** If tan θ = 2, find (3 sin θ + cos θ)/(sin θ − cos θ).  (A) 5  (B) 6  (C) 7  (D) 8
+
+**Q13.** If sin θ + cos θ = 7/5, then sin θ cos θ = ?  (A) 12/25  (B) 6/25  (C) 24/25  (D) 2/5
+
+**Q14.** If sec θ + tan θ = 3, then sec θ = ?  (A) 5/3  (B) 4/3  (C) 3/2  (D) 2
+
+**Q15.** tan 10° × tan 20° × tan 45° × tan 70° × tan 80° = ?  (A) 0  (B) 1  (C) 2  (D) √3
+
+**Q16.** Maximum value of 3 sin θ + 4 cos θ?  (A) 4  (B) 5  (C) 7  (D) 12
+
+**Q17.** The elevation of the top of a tower from a point 30 m from its base is 60°. Height?  (A) 30 m  (B) 10√3 m  (C) 30√3 m  (D) 60 m
+
+**Q18.** A 10 m ladder leans against a wall making 60° with the ground. Height reached on the wall?  (A) 5 m  (B) 5√3 m  (C) 10√3 m  (D) 10 m
+
+**Q19.** The sun's elevation is 45°. Shadow of a 15 m pole?  (A) 15 m  (B) 15√3 m  (C) 15/√3 m  (D) 30 m
+
+**Q20.** Minimum value of sec² θ + cosec² θ?  (A) 1  (B) 2  (C) 4  (D) 8
+
+<details>
+<summary>Answers</summary>
+
+11. **(B)** 1/4 + 1/4 + 1 = 3/2
+12. **(C)** (3 × 2 + 1)/(2 − 1) = 7
+13. **(A)** (49/25 − 1)/2 = 12/25
+14. **(A)** sec θ − tan θ = 1/3, so sec θ = 5/3
+15. **(B)** tan 10° tan 80° = 1 and tan 20° tan 70° = 1
+16. **(B)** √(9 + 16) = 5
+17. **(C)** 30 tan 60° = 30√3
+18. **(B)** 10 sin 60° = 5√3
+19. **(A)** tan 45° = 1, so shadow = height
+20. **(C)** minimum at θ = 45°: 2 + 2 = 4
+</details>
+
+### Level 3 (SSC exam level)
+
+**Q21.** If 3 sin θ + 4 cos θ = 5, find 3 cos θ − 4 sin θ.
+
+**Q22.** If A + B = 45°, find (1 + tan A)(1 + tan B).
+
+**Q23.** The angle of elevation of the top of a tower is 30°. After walking 20 m towards its foot, it becomes 45°. Find the height.
+
+**Q24.** The angles of elevation of the top of a tower from two points 4 m and 9 m from its base, in a straight line on the same side, are complementary. Find the height.
+
+**Q25.** Simplify sin θ/(1 + cos θ) + (1 + cos θ)/sin θ.
+
+**Q26.** Find sin² 1° + sin² 2° + … + sin² 89°.
+
+**Q27.** Find tan 75° + tan 15°.
+
+**Q28.** If sin θ cos θ = 1/4, find sin⁴ θ + cos⁴ θ.
+
+**Q29.** When the sun's elevation changes from 60° to 30°, the shadow of a tower increases by 20 m. Find the height of the tower.
+
+<details>
+<summary>Answers</summary>
+
+21. **0**
+22. **2**
+23. **10(√3 + 1) ≈ 27.3 m**
+24. **6 m**
+25. **2 cosec θ**
+26. **44.5**
+27. **4** ((2 + √3) + (2 − √3))
+28. **7/8**
+29. **10√3 ≈ 17.3 m** (h(√3 − 1/√3) = 20, so h = 10√3)
+</details>
+
+---
+
+## 14. Common mistakes (सामान्य गलतियाँ)
+
+- ❌ Mixing up **sin and cos values** at 30° and 60°. ✅ Use the √0/2 to √4/2 trick, and reverse it for cos.
+- ❌ Writing **tan 90°** or **cot 0°** as a number. ✅ They are not defined.
+- ❌ Forgetting that **cosec, sec and cot are reciprocals**. ✅ cosec = 1/sin, sec = 1/cos, cot = 1/tan.
+- ❌ Writing (sin θ + cos θ)² = sin² θ + cos² θ. ✅ It is 1 + 2 sin θ cos θ.
+- ❌ Treating sin A + sin B as sin (A + B). ✅ Trigonometric ratios are not linear.
+- ❌ Writing 1 − sin² θ = sin θ. ✅ 1 − sin² θ = cos² θ.
+- ❌ Measuring the angle of depression from the **vertical**. ✅ It is measured from the horizontal.
+- ❌ Mixing degrees and radians. ✅ Convert using π = 180°.
+- ❌ Using value putting and **checking only one option**. ✅ Check all options.
+- ❌ Using the wrong triangle sides for tan θ. ✅ tan θ = height ÷ horizontal distance.
+
+---
+
+## 15. Quick revision: formula sheet
+
+| Concept | Formula |
+|---|---|
+| Ratios | sin = P/H, cos = B/H, tan = P/B |
+| Reciprocals | cosec = 1/sin, sec = 1/cos, cot = 1/tan |
+| Quotient | tan = sin/cos |
+| Pythagorean identities | sin² + cos² = 1, 1 + tan² = sec², 1 + cot² = cosec² |
+| Complementary | sin (90° − θ) = cos θ, tan (90° − θ) = cot θ |
+| Radians | π = 180° |
+| sin θ + cos θ = p | sin θ cos θ = (p² − 1)/2 |
+| sin⁴ + cos⁴ | 1 − 2 sin² cos² |
+| sin⁶ + cos⁶ | 1 − 3 sin² cos² |
+| a sin θ + b cos θ | Max √(a² + b²), min −√(a² + b²) |
+| Height and distance | tan θ = height/distance |
+| Two angles α, β, gap d | h = d / (cot α − cot β) |
+| Complementary angles, distances a, b | h = √(ab) |
+| Sum formula | sin (A + B) = sin A cos B + cos A sin B |
+| Double angle | sin 2θ = 2 sin θ cos θ |
+
+---
+
+## 16. Study plan and resources
+
+| Step | Topic |
+|---|---|
+| 1 | Ratios, standard values and Pythagorean triples |
+| 2 | Complementary angles and radians |
+| 3 | Identities, simplification and value putting |
+| 4 | Algebraic patterns and maximum or minimum values |
+| 5 | Height and distance, then timed previous-year questions |
+
+**Daily practice target:**
+
+- 10 questions on values, identities and complementary angles.
+- 10 questions on patterns and height and distance.
+- 10 mixed questions, then revise the formula sheet for 10 minutes.
+
+**Next chapters:** Geometry (ज्यामिति) and Algebra (बीजगणित).
+
+- [Complete Maths Guide](/docs/tutorial-basics/maths)
+- [Study Resources: YouTube Playlists](/docs/study-resources)
+- **Free guide:** SATHEE (IIT Kanpur) SSC Quantitative Aptitude preparation guide
+- **Practice:** Physics Wallah SSC CGL trigonometry questions and solutions
+- **Books:** Rakesh Yadav 7300+ Questions, KD Campus module, Abhinay Sharma Maths
+- **Official syllabus:** ssc.gov.in
+
+---
+
+**Last Updated:** December 2026

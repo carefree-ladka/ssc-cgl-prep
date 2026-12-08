@@ -1,0 +1,287 @@
+---
+sidebar_position: 1
+---
+# Number System Roadmap (संख्या पद्धति)
+
+**Level:** Beginner to Intermediate · **Exam:** SSC CGL · **Language:** Hindi + English
+
+## Table of Contents (विषय सूची)
+
+1. [Exam weightage and priority](#1-exam-weightage-and-priority)
+2. [Types of numbers](#2-types-of-numbers-सखयओ-क-परकर)
+3. [Even, odd, prime, co-prime](#3-even-odd-prime-co-prime)
+4. [Divisibility rules](#4-divisibility-rules-वभजयत-क-नयम) 🔥
+5. [Factors and zeros](#5-factors-and-zeros-गणनखड)
+6. [HCF and LCM](#6-hcf-and-lcm-मस-और-लस) 🔥
+7. [Remainders](#7-remainders-शषफल) 🔥
+8. [Unit digit](#8-unit-digit-इकई-क-अक) 🔥
+9. [Sums, decimals and squares](#9-sums-decimals-and-squares)
+10. [SSC CGL previous-year samples](#10-ssc-cgl-previous-year-samples)
+11. [Practice test](#11-practice-test)
+12. [Common mistakes](#12-common-mistakes-समनय-गलतय)
+13. [Study plan and resources](#13-study-plan-and-resources)
+
+🔥 = learn these first
+
+---
+
+## 1. Exam weightage and priority
+
+| Tier | Reported Number System questions |
+|---|---|
+| Tier 1 | Usually **1–2** (some sites report up to 3–5) |
+| Tier 2 | About **5–6** in some analyses (others report fewer) |
+
+These are estimates from coaching sites, not official SSC figures.
+
+:::tip सबसे ज़रूरी (Most important)
+**Divisibility, remainders, HCF-LCM and unit digit.** The same methods also help in simplification and option elimination.
+:::
+
+---
+
+## 2. Types of numbers (संख्याओं के प्रकार)
+
+| Type | Meaning | Examples |
+|---|---|---|
+| Natural (प्राकृतिक) | Counting numbers | 1, 2, 3 |
+| Whole (पूर्ण) | Natural numbers and 0 | 0, 1, 2 |
+| Integers (पूर्णांक) | Negative, zero, positive | −2, 0, 5 |
+| Rational (परिमेय) | p/q form, p and q integers, **q ≠ 0** | 1/2, 7, 0.333… |
+| Irrational (अपरिमेय) | Cannot be written as p/q | √2, π |
+| Real (वास्तविक) | Rational and irrational | All of the above |
+
+**N ⊂ W ⊂ Z ⊂ Q ⊂ R**
+
+:::caution Trap
+**22/7 is rational**, but **π is irrational**. 22/7 is only an approximation.
+:::
+
+---
+
+## 3. Even, odd, prime, co-prime
+
+| Operation | Result |
+|---|---|
+| Even ± Even, Odd ± Odd | **Even** |
+| Even ± Odd | **Odd** |
+| Even × any integer | **Even** |
+| Odd × Odd | **Odd** |
+
+- **Prime (अभाज्य):** greater than 1 with exactly two factors.
+- **Composite (भाज्य):** greater than 1 with more than two factors.
+- **Co-prime (सह-अभाज्य):** HCF is 1, such as (8, 15). They need not be prime.
+
+:::info याद रखें
+- **0 and 1** are neither prime nor composite.
+- **2** is the smallest and the only even prime.
+- There are **25 primes** up to 100.
+:::
+
+2, 3, 5, 7, 11, 13, 17, 19, 23, 29, 31, 37, 41, 43, 47, 53, 59, 61, 67, 71, 73, 79, 83, 89, 97
+
+**Prime test:** divide by primes up to √n. For 97, check 2, 3, 5, 7. None divides it, so it is prime.
+
+---
+
+## 4. Divisibility rules (विभाज्यता के नियम)
+
+| By | Rule |
+|---|---|
+| 2, 4, 8 | Last **1, 2, 3** digits divisible by 2, 4, 8 |
+| 3, 9 | Digit sum divisible by 3, 9 |
+| 5, 10 | Last digit 0 or 5; last digit 0 |
+| 6 | Divisible by **2 and 3** |
+| 7 | Remaining number − 2 × last digit is divisible by 7 |
+| 11 | Difference of alternate digit sums is 0 or a multiple of 11 |
+| 13 | Remaining number + 4 × last digit is divisible by 13 |
+
+**Composite divisors: split into co-prime factors**
+
+- **72 = 8 × 9**
+- **88 = 8 × 11**
+- **99 = 9 × 11**
+- **1001 = 7 × 11 × 13**, so any number of the form *abcabc* is divisible by all three.
+
+**Solved (exam style):** 4x5y2 is divisible by 72. Find x for the largest y.
+
+- By 8: 5y2 must be divisible by 8, so y = 1, 5 or 9. Take **y = 9**.
+- By 9: 4 + x + 5 + 9 + 2 = 20 + x, so **x = 7**.
+
+---
+
+## 5. Factors and zeros (गुणनखंड)
+
+If N = a^p × b^q × c^r (a, b, c prime):
+
+- **Number of factors = (p+1)(q+1)(r+1)**
+- 360 = 2³ × 3² × 5, so factors = 4 × 3 × 2 = **24**
+
+**Trailing zeros in n!** = ⌊n/5⌋ + ⌊n/25⌋ + ⌊n/125⌋ + …
+
+For 100!, zeros = 20 + 4 = **24**.
+
+---
+
+## 6. HCF and LCM (म.स. और ल.स.)
+
+- **HCF × LCM = product of the numbers** (for **two** numbers)
+- HCF of fractions = HCF of numerators / LCM of denominators
+- LCM of fractions = LCM of numerators / HCF of denominators
+
+(Use fractions in lowest terms.)
+
+| Question asks | Method |
+|---|---|
+| Least number leaving the same remainder r | **LCM + r** |
+| Least number where divisor − remainder = k | **LCM − k** |
+| Greatest number leaving the same remainder | **HCF of the differences** |
+| Bells ringing together again | **LCM** |
+
+- Least number leaving remainder 5 with 12, 15, 18 (above 5): 180 + 5 = **185**
+- Greatest number leaving the same remainder with 43, 91, 183: HCF(48, 92) = **4**
+
+---
+
+## 7. Remainders (शेषफल)
+
+- Replace each number by its remainder, then multiply or add.
+- Look for a power that leaves **1** or **−1**.
+
+**Example:** 2¹⁰⁰ ÷ 7. Since 2³ leaves 1, 2¹⁰⁰ = (2³)³³ × 2, so the remainder is **2**.
+
+| Expression | Divisible by |
+|---|---|
+| xⁿ − aⁿ | (x − a) always |
+| xⁿ − aⁿ | (x + a) when n is **even** |
+| xⁿ + aⁿ | (x + a) when n is **odd** |
+
+---
+
+## 8. Unit digit (इकाई का अंक)
+
+| Base ends in | Cycle |
+|---|---|
+| 0, 1, 5, 6 | Same digit |
+| 4 | 4, 6 |
+| 9 | 9, 1 |
+| 2 | 2, 4, 8, 6 |
+| 3 | 3, 9, 7, 1 |
+| 7 | 7, 9, 3, 1 |
+| 8 | 8, 4, 2, 6 |
+
+(For positive integer powers.)
+
+**Example:** 7⁹⁵. 95 ÷ 4 leaves 3, so take the third term: **3**.
+
+:::caution
+Remainder **0** means take the **last** term of the cycle.
+:::
+
+---
+
+## 9. Sums, decimals and squares
+
+| Series | Sum |
+|---|---|
+| First n natural numbers | **n(n+1)/2** |
+| First n squares | **n(n+1)(2n+1)/6** |
+| First n cubes | **[n(n+1)/2]²** |
+| First n odd numbers | **n²** |
+| First n even numbers | **n(n+1)** |
+
+- **Recurring decimals:** 0.777… = 7/9, 0.4545… = 45/99 = 5/11
+- **A perfect square never ends in 2, 3, 7 or 8.** Ending in another digit does not guarantee a square.
+
+---
+
+## 10. SSC CGL previous-year samples
+
+These are reworded from a third-party compilation of 2025 shifts. Check them against official papers.
+
+**P1.** Express 0.232323… as a fraction.
+
+<details>
+<summary>Answer</summary>
+
+**23/99**
+</details>
+
+**P2.** What is the smallest number to add to 5600 to get a perfect square?
+
+<details>
+<summary>Answer</summary>
+
+**25**, since 75² = 5625.
+</details>
+
+**P3.** 4112 trees are planted in a square formation and 16 are left over. How many trees are in each row?
+
+<details>
+<summary>Answer</summary>
+
+**64**, since 4112 − 16 = 4096 = 64².
+</details>
+
+---
+
+## 11. Practice test
+
+1. Which is divisible by 9: 1234, 2345, 7290, 4567?
+2. Is √2 rational or irrational?
+3. Which pair is co-prime: (14, 21), (18, 25), (12, 18), (15, 25)?
+4. How many primes are there up to 50?
+5. What is the smallest positive number divisible by 2, 3, 4, 5 and 6?
+6. Is 7392 divisible by 3, 4, 8 and 11?
+7. Find the sum of the first 50 natural numbers.
+8. Find the sum of the first 20 odd numbers.
+9. A number has digit sum 27. Must it be divisible by 5, 7, 9 or 11?
+10. Find the unit digit of 3⁴⁰.
+
+<details>
+<summary>Answers</summary>
+
+1. **7290** (digit sum 18)
+2. **Irrational**
+3. **(18, 25)**
+4. **15**
+5. **60**
+6. **Yes, all four**
+7. **1275**
+8. **400**
+9. **9**
+10. **1**
+</details>
+
+---
+
+## 12. Common mistakes (सामान्य गलतियाँ)
+
+- ❌ Calling 1 prime. ✅ It is neither prime nor composite.
+- ❌ Testing 72 as 6 × 12. ✅ Use **8 × 9**, which are co-prime.
+- ❌ Using HCF × LCM = product for three numbers. ✅ It is a rule for two.
+- ❌ Mixing up positions in the 11 test. ✅ Add alternate digits, then subtract.
+
+---
+
+## 13. Study plan and resources
+
+| Step | Topic |
+|---|---|
+| 1 | Types of numbers and primes |
+| 2 | Divisibility and factors |
+| 3 | HCF and LCM |
+| 4 | Remainders and unit digit |
+| 5 | Surds, simplification and timed previous-year questions |
+
+Solve **15–20 questions per subtopic**, then at least **50 previous-year questions**.
+
+- [Complete Maths Guide](/docs/tutorial-basics/maths)
+- [Study Resources: YouTube Playlists](/docs/study-resources)
+- **Videos:** Aditya Ranjan Sir and Rakesh Yadav Sir number system lessons
+- **Books:** Rakesh Yadav 7300+ Questions, KD Campus module, Abhinay Sharma Maths
+- **Official syllabus:** ssc.gov.in
+
+---
+
+**Last Updated:** December 2026
