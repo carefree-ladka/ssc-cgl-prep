@@ -2,10 +2,19 @@
 
 A comprehensive preparation guide for the Staff Selection Commission Combined Graduate Level (SSC CGL) exam built with Docusaurus.
 
+## 🌐 Live Site
+
+**https://carefree-ladka.github.io/ssc-cgl-prep/**
+
+---
+
 ## 🎯 Features
 
+- **Dark Theme** - Modern dark interface with gradient cards
 - **Complete Study Materials** - Detailed guides for all SSC CGL subjects
-- **Maths Guide** - Comprehensive quantitative aptitude with formulas, tricks, and examples
+- **Learning Roadmaps** - Step-by-step bilingual (Hindi+English) topic guides
+- **Math Formulas with LaTeX** - Beautiful mathematical notation rendering
+- **Interactive Quizzes** - Practice questions with detailed solutions
 - **Study Resources** - Curated YouTube playlists from top educators
 - **Structured Learning** - Topic-wise organized content
 - **Free Access** - All resources are completely free
@@ -13,13 +22,14 @@ A comprehensive preparation guide for the Staff Selection Commission Combined Gr
 ## 📚 Subjects Covered
 
 1. **Maths (Quantitative Aptitude)** ✅
-   - Number System
-   - Simplification, Surds, Indices
-   - Percentage, Ratio, Average
-   - Profit & Loss, Discount, Interest
+   - Learning Roadmaps for 13+ topics with bilingual content
+   - Number System, Percentage, Average
+   - Profit & Loss, Ratio & Proportion
+   - Simple & Compound Interest
    - Time & Work, Time Speed Distance
-   - Algebra, Geometry, Mensuration
-   - Trigonometry, Data Interpretation
+   - Geometry, Mensuration, Trigonometry
+   - Data Interpretation
+   - Simplification & Approximation
 
 2. **Study Resources** ✅
    - Maths YouTube Playlists (Aditya Ranjan Sir)
@@ -29,8 +39,18 @@ A comprehensive preparation guide for the Staff Selection Commission Combined Gr
    - Computer Knowledge
    - Combined PRAYAAS Course
 
-3. **English** (Coming Soon)
-4. **Reasoning** (Coming Soon)
+3. **English** ✅
+   - Complete syllabus guide with grammar rules
+   - Vocabulary, Idioms & Phrases
+   - Error Spotting, Sentence Improvement
+   - Reading Comprehension strategies
+
+4. **Reasoning** ✅
+   - Verbal & Non-Verbal Reasoning
+   - Complete guide with tricks and shortcuts
+   - Analogies, Series, Coding-Decoding
+   - Blood Relations, Direction Sense, Syllogism
+
 5. **General Awareness** (Coming Soon)
 
 ## 🚀 Getting Started
@@ -59,10 +79,27 @@ The site will be available at `http://localhost:3000/`
 
 ```
 docs/
-├── intro.mdx                    # Welcome page & exam overview
-├── study-resources.mdx          # YouTube playlists & resources
+├── intro.mdx                       # Welcome page & exam overview
+├── study-resources.mdx             # YouTube playlists & resources
+├── roadmaps/                       # Topic-wise learning roadmaps
+│   ├── index.mdx                   # Roadmaps catalog
+│   ├── number-system.mdx           # Number System complete guide
+│   ├── percentage.mdx              # Percentage with quizzes
+│   ├── average.mdx                 # Average formulas & tricks
+│   ├── profit-loss.mdx             # Profit & Loss
+│   ├── ratio-proportion.mdx        # Ratio, Proportion & Partnership
+│   ├── simple-compound-interest.mdx
+│   ├── time-and-work.mdx
+│   ├── time-speed-distance.mdx
+│   ├── geometry.mdx
+│   ├── mensuration.mdx
+│   ├── trigonometry.mdx
+│   ├── data-interpretation.mdx
+│   └── simplification-approximation.mdx
 └── tutorial-basics/
-    └── maths.mdx               # Complete maths guide
+    ├── maths.mdx                   # Complete maths syllabus guide
+    ├── english.mdx                 # English syllabus guide
+    └── reasoning.mdx               # Reasoning syllabus guide
 ```
 
 ## 🎨 Design Features
@@ -76,10 +113,22 @@ docs/
 
 ## 🛠️ Built With
 
-- [Docusaurus](https://docusaurus.io/) - Documentation framework
-- React - UI components
+- [Docusaurus 3](https://docusaurus.io/) - Modern documentation framework
+- React 18 - UI components
 - TypeScript - Type safety
-- CSS Modules - Styling
+- CSS Modules - Component styling
+- KaTeX - Mathematical formula rendering
+- remark-math & rehype-katex - LaTeX support in MDX
+
+## 🎨 Features
+
+- **Dark Theme** - Eye-friendly dark mode throughout
+- **Responsive Design** - Works perfectly on mobile, tablet, and desktop
+- **Fast Performance** - Static site generation for instant page loads
+- **SEO Optimized** - Built-in SEO best practices
+- **Math Support** - Beautiful LaTeX formulas with KaTeX
+- **Admonitions** - Styled info, warning, tip, and note boxes
+- **Code Highlighting** - Syntax highlighting for code examples
 
 ## 📝 Development
 
@@ -101,19 +150,11 @@ This command generates static content into the `build` directory and can be serv
 
 ### Deployment
 
-Using SSH:
+The site automatically deploys to GitHub Pages on every push to the `master` branch.
 
-```bash
-USE_SSH=true npm run deploy
-```
+**Live URL**: https://carefree-ladka.github.io/ssc-cgl-prep/
 
-Not using SSH:
-
-```bash
-GIT_USER=<Your GitHub username> npm run deploy
-```
-
-If you are using GitHub Pages for hosting, this command is a convenient way to build the website and push to the `gh-pages` branch.
+For detailed deployment instructions, see [DEPLOYMENT.md](./DEPLOYMENT.md)
 
 ## 📂 Project Structure
 
