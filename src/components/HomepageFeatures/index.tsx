@@ -44,7 +44,7 @@ const CourseList: CourseCard[] = [
       </>
     ),
     color: '#4ECDC4',
-    link: '/docs/intro',
+    link: '/docs/tutorial-basics/english',
   },
   {
     title: 'Reasoning',
@@ -55,7 +55,7 @@ const CourseList: CourseCard[] = [
       </>
     ),
     color: '#FFE66D',
-    link: '/docs/intro',
+    link: '/docs/tutorial-basics/reasoning',
   },
   {
     title: 'General Awareness',
