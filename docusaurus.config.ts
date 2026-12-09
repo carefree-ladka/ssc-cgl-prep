@@ -148,12 +148,10 @@ const config: Config = {
       theme: prismThemes.github,
       darkTheme: prismThemes.dracula,
     },
-    mermaid: {
-      theme: {light: 'neutral', dark: 'dark'},
-      options: {
-        maxTextSize: 50000,
-      },
-    },
+  themes: ['@docusaurus/theme-mermaid'],
+  markdown: {
+    mermaid: true,
+  },
   } satisfies Preset.ThemeConfig,
 };
 
