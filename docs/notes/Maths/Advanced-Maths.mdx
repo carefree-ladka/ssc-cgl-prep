@@ -1,0 +1,429 @@
+---
+title: "SSC CGL – Advanced Maths (Algebra, Geometry, Mensuration, Trigonometry, Statistics)"
+description: "Theorems, identities, formulas and shortcuts for SSC CGL Tier 1 and Tier 2"
+---
+
+# 📐 SSC CGL – Advanced Maths
+
+> **Importance legend**
+> ⭐⭐⭐ = <mark>Must-do, asked in almost every shift</mark> · ⭐⭐ = Asked often · ⭐ = Occasional
+> **T1** = Tier 1 · **T2** = Tier 2 Mathematical Abilities
+>
+> 📁 Arithmetic and DI are in **`Quantitive Aptitude/Quantitative-Aptitude-Arithmetic.mdx`**.
+
+## 📑 Table of Contents
+
+| # | Topic | T1 | T2 |
+|---|-------|----|----|
+| 1 | [Algebra – identities](#algebra) | ⭐⭐⭐ | ⭐⭐⭐ |
+| 2 | [Algebra – value-putting & x + 1/x tricks](#algebra-tricks) | ⭐⭐⭐ | ⭐⭐⭐ |
+| 3 | [Lines & Angles](#lines) | ⭐ | ⭐⭐ |
+| 4 | [Triangles – centres, theorems, congruence, similarity](#triangles) | ⭐⭐⭐ | ⭐⭐⭐ |
+| 5 | [Circles](#circles) | ⭐⭐⭐ | ⭐⭐⭐ |
+| 6 | [Quadrilaterals & Polygons – areas and properties](#polygons) | ⭐⭐ | ⭐⭐ |
+| 7 | [Coordinate Geometry (linear-equation graphs: see Arithmetic file §16)](#coordinate) | ⭐ | ⭐⭐ |
+| 8 | [Mensuration 2D (incl. segments, inscribed shapes)](#mensuration-2d) | ⭐⭐⭐ | ⭐⭐ |
+| 9 | [Mensuration 3D](#mensuration-3d) | ⭐⭐⭐ | ⭐⭐⭐ |
+| 10 | [Trigonometry – radians, quadrants, ratios & identities](#trigonometry) | ⭐⭐⭐ | ⭐⭐⭐ |
+| 11 | [Trigonometry – max/min & tricks](#trig-tricks) | ⭐⭐ | ⭐⭐⭐ |
+| 12 | [Heights & Distances](#heights) | ⭐ | ⭐⭐ |
+| 13 | [Statistics & Probability](#statistics) | ⭐ | ⭐⭐⭐ |
+| 14 | [Strategy](#strategy) | ⭐⭐⭐ | ⭐⭐⭐ |
+| 15 | [Sources](#sources) | | |
+
+### 📊 Weightage (approx. questions per shift)
+
+| Topic | Tier 1 (of 25) | Tier 2 (of 30) |
+|-------|----------------|----------------|
+| Geometry | 2–4 | <mark>4–15</mark> |
+| Mensuration | 2–4 | 3–6 |
+| Trigonometry | 1–4 | 3–9 |
+| Algebra | 1–2 | 2–6 |
+| Statistics & Probability | 0–1 | 2–4 |
+| Heights & Distances | 0–1 | 0–1 |
+| Coordinate Geometry | 0–1 | 0–1 |
+
+> 💡 <mark>Geometry + Mensuration + Trigonometry = 5–12 questions in Tier 1.</mark> These are formula-based and fast once memorised.
+
+---
+
+<a id="algebra"></a>
+## 1. Algebra – identities ⭐⭐⭐
+
+| Identity | |
+|----------|---|
+| `(a ± b)² = a² ± 2ab + b²` | |
+| `a² − b² = (a − b)(a + b)` | |
+| `(a ± b)³ = a³ ± b³ ± 3ab(a ± b)` | |
+| `a³ + b³ = (a + b)(a² − ab + b²)` | |
+| `a³ − b³ = (a − b)(a² + ab + b²)` | |
+| `(a + b + c)² = a² + b² + c² + 2(ab + bc + ca)` | |
+| <mark>`a³ + b³ + c³ − 3abc = (a + b + c)(a² + b² + c² − ab − bc − ca)`</mark> | |
+| If `a + b + c = 0` → <mark>`a³ + b³ + c³ = 3abc`</mark> | ⭐⭐⭐ |
+| `a² + b² + c² − ab − bc − ca = ½[(a−b)² + (b−c)² + (c−a)²]` | |
+| `a⁴ + a²b² + b⁴ = (a² + ab + b²)(a² − ab + b²)` | |
+
+> 💡 If `a² + b² + c² = ab + bc + ca`, then `a = b = c`.
+> 💡 If `x² + y² + z² = 0` (real numbers), then `x = y = z = 0`. Similarly `(x−a)² + (y−b)² = 0` → `x = a, y = b`.
+
+---
+
+<a id="algebra-tricks"></a>
+## 2. Algebra – `x + 1/x` family & value-putting ⭐⭐⭐
+
+| Given | Result |
+|-------|--------|
+| `x + 1/x = k` | `x² + 1/x² = k² − 2` |
+| | `x³ + 1/x³ = k³ − 3k` |
+| | `x⁴ + 1/x⁴ = (k² − 2)² − 2` |
+| `x − 1/x = k` | `x² + 1/x² = k² + 2`, `x³ − 1/x³ = k³ + 3k` |
+| <mark>`x + 1/x = 2`</mark> | `x = 1` → every power sum = 2 |
+| `x + 1/x = −2` | `x = −1` |
+| <mark>`x + 1/x = 1`</mark> | `x³ = −1` → `x³ + 1/x³ = −2` |
+| `x + 1/x = −1` | `x³ = 1` |
+| `x + 1/x = √3` | `x⁶ = −1`, so `x⁶ + 1/x⁶ = −2` |
+| `x² − kx + 1 = 0` | same as `x + 1/x = k` (divide by x) |
+
+> 💡 **Value-putting:** if an expression is symmetric and the options are numbers, put simple values (`a = 1, b = 0, c = −1` or `a = b = c`) that satisfy the given condition. Toppers solve 50%+ of algebra this way.
+
+**Example:** If `a + b + c = 0`, find `(a² + b² + c²)/(ab + bc + ca)`. Put `a = 1, b = 1, c = −2`: `6 / (1 − 2 − 2)` = **−2**.
+
+---
+
+<a id="lines"></a>
+## 3. Lines & Angles ⭐
+
+- Parallel lines cut by a transversal: corresponding and alternate angles are **equal**; co-interior angles sum to **180°**.
+- Angles around a point = 360°, on a straight line = 180°.
+- **Complement** of θ = 90° − θ; **supplement** = 180° − θ.
+
+---
+
+<a id="triangles"></a>
+## 4. Triangles ⭐⭐⭐
+
+### Basic rules
+- Sum of angles = 180°; exterior angle = sum of the two opposite interior angles.
+- Sum of any two sides is **greater than** the third side; their difference is **less than** the third side.
+- Largest side is opposite the largest angle.
+
+### Centres of a triangle ⭐⭐⭐
+
+```mermaid
+graph LR
+    M["Medians meet"] --> G["Centroid (G): divides median 2 : 1"]
+    AB["Angle bisectors meet"] --> I["Incentre (I): centre of incircle"]
+    PB["Perpendicular bisectors meet"] --> O["Circumcentre (O): centre of circumcircle"]
+    AL["Altitudes meet"] --> H["Orthocentre (H)"]
+```
+
+| Centre | Key angle result |
+|--------|------------------|
+| Incentre | <mark>`∠BIC = 90° + A/2`</mark> |
+| Excentre | `∠BI₁C = 90° − A/2` |
+| Circumcentre | `∠BOC = 2A` |
+| Orthocentre | `∠BHC = 180° − A` |
+| Centroid | Area of each of the 6 small triangles = 1/6 of the triangle |
+
+> 💡 In an **equilateral** triangle all four centres coincide. In a **right** triangle, circumcentre = midpoint of hypotenuse, orthocentre = right-angle vertex.
+
+### Important theorems
+
+| Theorem | Statement |
+|---------|-----------|
+| Pythagoras | `a² + b² = c²` |
+| Angle bisector | `BD/DC = AB/AC` |
+| Apollonius (median) | `AB² + AC² = 2(AD² + BD²)` |
+| Basic proportionality (Thales) | Line parallel to one side divides the other two proportionally |
+| Midpoint theorem | Line joining midpoints is parallel to the third side and half of it |
+| Similar triangles | Ratio of areas = (ratio of sides)² |
+| Sum of medians | `3(a² + b² + c²) = 4(sum of squares of medians)` |
+
+### Congruence & similarity rules ⭐⭐
+
+| Congruence (same shape **and** size) | Similarity (same shape) |
+|--------------------------------------|-------------------------|
+| **SSS** – three sides equal | **SSS** – three sides in the same ratio |
+| **SAS** – two sides and the included angle | **SAS** – two sides in ratio, included angle equal |
+| **ASA / AAS** – two angles and a side | **AA** – two angles equal |
+| **RHS** – right angle, hypotenuse, one side | |
+
+> ⚠️ <mark>**SSA** and **AAA** do not prove congruence.</mark> AAA proves only similarity.
+> 💡 In similar triangles, the ratio of sides = ratio of heights = ratio of medians = ratio of perimeters. Ratio of **areas** = square of that ratio.
+
+### Right triangle special results
+- Altitude on hypotenuse: `p = ab/c`.
+- Circumradius `R = c/2`; Inradius `r = (a + b − c)/2`.
+- Common triplets: 3-4-5, 5-12-13, 8-15-17, 7-24-25, 9-40-41, 20-21-29.
+
+### Triangle formulas
+
+| Quantity | Formula |
+|----------|---------|
+| Area (Heron) | `√[s(s−a)(s−b)(s−c)]`, `s = (a+b+c)/2` |
+| Equilateral area | `(√3/4)a²` |
+| Equilateral height | `(√3/2)a` |
+| Equilateral inradius / circumradius | `a/(2√3)` and `a/√3` (R = 2r) |
+| Any triangle | `r = Area/s`, `R = abc/(4 × Area)` |
+
+---
+
+<a id="circles"></a>
+## 5. Circles ⭐⭐⭐
+
+| Property | Result |
+|----------|--------|
+| Angle at centre | **2 ×** angle at circumference on the same arc |
+| Angle in semicircle | **90°** |
+| Angles in the same segment | equal |
+| Cyclic quadrilateral | opposite angles sum to **180°**; exterior angle = interior opposite angle |
+| Tangent ⟂ radius | at point of contact |
+| Two tangents from an external point | equal in length |
+| <mark>Tangent–secant</mark> | `PT² = PA × PB` |
+| Intersecting chords | `AP × PB = CP × PD` |
+| Alternate segment theorem | angle between tangent and chord = angle in alternate segment |
+| Perpendicular from centre to chord | bisects the chord |
+
+### Common tangents (distance between centres `d`)
+
+| Tangent | Length |
+|---------|--------|
+| Direct (does not cross the line of centres) | <mark>`√(d² − (r₁ − r₂)²)`</mark> |
+| Transverse (crossing) | `√(d² − (r₁ + r₂)²)` |
+
+| Circle position | Number of common tangents |
+|-----------------|---------------------------|
+| Separate | 4 |
+| Touching externally | 3 |
+| Intersecting | 2 |
+| Touching internally | 1 |
+| One inside the other | 0 |
+
+---
+
+<a id="polygons"></a>
+## 6. Quadrilaterals & Polygons ⭐⭐
+
+| Polygon with `n` sides | Formula |
+|------------------------|---------|
+| Sum of interior angles | `(n − 2) × 180°` |
+| Each interior angle (regular) | `(n − 2) × 180°/n` |
+| Each exterior angle (regular) | `360°/n` |
+| Number of diagonals | `n(n − 3)/2` |
+| Regular hexagon area | `(3√3/2)a²` |
+
+| Quadrilateral | Area |
+|---------------|------|
+| Rhombus | `d₁d₂/2`; side² = `(d₁/2)² + (d₂/2)²` |
+| Trapezium | `½(a + b) × h` |
+| Parallelogram | base × height |
+| Square | `a²` or `d²/2` |
+
+### Properties of quadrilaterals ⭐⭐
+
+| Property | Parallelogram | Rectangle | Rhombus | Square |
+|----------|---------------|-----------|---------|--------|
+| Opposite sides equal & parallel | ✅ | ✅ | ✅ | ✅ |
+| All sides equal | ❌ | ❌ | ✅ | ✅ |
+| All angles 90° | ❌ | ✅ | ❌ | ✅ |
+| Diagonals bisect each other | ✅ | ✅ | ✅ | ✅ |
+| Diagonals equal | ❌ | ✅ | ❌ | ✅ |
+| Diagonals perpendicular | ❌ | ❌ | ✅ | ✅ |
+| Diagonals bisect the angles | ❌ | ❌ | ✅ | ✅ |
+
+- Sum of interior angles of any quadrilateral = **360°**; adjacent angles of a parallelogram sum to **180°**.
+- Joining midpoints of the sides of **any** quadrilateral gives a **parallelogram** with half the area.
+- In a parallelogram, `d₁² + d₂² = 2(a² + b²)`.
+- A diagonal divides a parallelogram into two **congruent** triangles.
+- Triangles on the same base and between the same parallels have **equal area**; a triangle and a parallelogram on the same base and between the same parallels: triangle = ½ parallelogram.
+- **Trapezium:** the line joining midpoints of the non-parallel sides = `(a + b)/2` and is parallel to the bases.
+
+---
+
+<a id="coordinate"></a>
+## 7. Coordinate Geometry ⭐
+
+| Concept | Formula |
+|---------|---------|
+| Distance | `√[(x₂−x₁)² + (y₂−y₁)²]` |
+| Section (m : n internal) | `((mx₂ + nx₁)/(m+n), (my₂ + ny₁)/(m+n))` |
+| Centroid | `((x₁+x₂+x₃)/3, (y₁+y₂+y₃)/3)` |
+| Slope | `(y₂ − y₁)/(x₂ − x₁)`; parallel: `m₁ = m₂`; perpendicular: `m₁m₂ = −1` |
+| Area of triangle | `½ abs(x₁(y₂−y₃) + x₂(y₃−y₁) + x₃(y₁−y₂))` |
+| Line `ax + by + c = 0` | x-intercept `−c/a`, y-intercept `−c/b` |
+| Area of triangle formed by line with axes | `c²/(2abs(ab))` |
+
+---
+
+<a id="mensuration-2d"></a>
+## 8. Mensuration 2D ⭐⭐⭐ (T1)
+
+| Shape | Area | Perimeter |
+|-------|------|-----------|
+| Rectangle | `l × b` | `2(l + b)` |
+| Square | `a²` | `4a` |
+| Circle | `πr²` | `2πr` |
+| Semicircle | `πr²/2` | `πr + 2r` (= `36r/7`) |
+| Sector (angle θ) | `(θ/360)πr²` | arc `(θ/360)2πr` + `2r` |
+| Ring | `π(R² − r²)` | |
+| <mark>Segment</mark> (angle θ) | sector − triangle = `(θ/360)πr² − ½r² sinθ` | arc + chord |
+| Segment for θ = 90° | `r²(π/4 − 1/2)` = `(2/7)r²` ≈ `0.286r²` (with π = 22/7) | |
+| Segment for θ = 60° | `r²(π/6 − √3/4)` | |
+| Equilateral triangle in circle | side = `R√3` | |
+| Square in circle | side = `R√2` | |
+| Circle in square of side `a` | `r = a/2` | |
+
+> 💡 Wheel revolutions = distance ÷ circumference.
+> 💡 If each side ↑ by `x%`, area ↑ by `2x + x²/100 %`.
+
+---
+
+<a id="mensuration-3d"></a>
+## 9. Mensuration 3D ⭐⭐⭐
+
+| Solid | Volume | CSA / LSA | TSA |
+|-------|--------|-----------|-----|
+| Cuboid | `lbh` | `2h(l + b)` | `2(lb + bh + hl)` |
+| Cube | `a³` | `4a²` | `6a²` |
+| Cylinder | `πr²h` | `2πrh` | `2πr(r + h)` |
+| Cone | `⅓πr²h` | `πrl` | `πr(r + l)` |
+| Sphere | `(4/3)πr³` | `4πr²` | `4πr²` |
+| Hemisphere | `(2/3)πr³` | `2πr²` | `3πr²` |
+| Frustum | `(πh/3)(R² + r² + Rr)` | `πl(R + r)` | `πl(R + r) + πR² + πr²` |
+| Prism | base area × h | perimeter × h | LSA + 2 × base |
+| Pyramid | `⅓ × base area × h` | `½ × perimeter × slant height` | LSA + base |
+
+- Cone slant height `l = √(r² + h²)`. Cuboid diagonal = `√(l² + b² + h²)`; cube diagonal = `a√3`.
+- **Melting / recasting:** volume stays the same. Number of small solids = big volume ÷ small volume.
+- Cylinder : Cone : Sphere (same `r`, `h = 2r`) volume ratio = **3 : 1 : 2**.
+
+---
+
+<a id="trigonometry"></a>
+## 10. Trigonometry – ratios & identities ⭐⭐⭐
+
+### Degree ↔ Radian ⭐⭐
+
+<mark>`π radians = 180°`</mark> → degrees × π/180 = radians; radians × 180/π = degrees. 1 radian ≈ **57.3°**.
+
+| Degrees | 30° | 45° | 60° | 90° | 120° | 180° | 270° | 360° |
+|---------|-----|-----|-----|-----|------|------|------|------|
+| Radians | π/6 | π/4 | π/3 | π/2 | 2π/3 | π | 3π/2 | 2π |
+
+- Arc length `l = rθ` (θ in radians). Grade system: 90° = **100 grades**.
+- Angle traced by a clock hand: minute hand moves π/30 radians per minute.
+
+### Quadrant signs ("All Students Take Coffee")
+
+| Quadrant | Positive ratios |
+|----------|-----------------|
+| I (0°–90°) | **All** |
+| II (90°–180°) | **sin**, cosec |
+| III (180°–270°) | **tan**, cot |
+| IV (270°–360°) | **cos**, sec |
+
+- `sin(180° − θ) = sinθ`, `cos(180° − θ) = −cosθ`, `tan(180° − θ) = −tanθ`.
+- For 90° ± θ or 270° ± θ, the ratio **changes** (sin ↔ cos, tan ↔ cot); for 180° ± θ or 360° ± θ it **stays the same**. Then apply the quadrant sign.
+
+### Standard values
+
+| θ | 0° | 30° | 45° | 60° | 90° |
+|---|----|-----|-----|-----|-----|
+| sin | 0 | 1/2 | 1/√2 | √3/2 | 1 |
+| cos | 1 | √3/2 | 1/√2 | 1/2 | 0 |
+| tan | 0 | 1/√3 | 1 | √3 | ∞ |
+
+> 💡 **Memory:** sin = `√0/2, √1/2, √2/2, √3/2, √4/2`. cos is the same list reversed.
+
+### Identities
+
+| Identity |
+|----------|
+| `sin²θ + cos²θ = 1` |
+| `1 + tan²θ = sec²θ` → <mark>`secθ − tanθ = 1/(secθ + tanθ)`</mark> |
+| `1 + cot²θ = cosec²θ` → `cosecθ − cotθ = 1/(cosecθ + cotθ)` |
+| `sin(90° − θ) = cosθ`, `tan(90° − θ) = cotθ`, `sec(90° − θ) = cosecθ` |
+| `sin2θ = 2sinθcosθ`, `cos2θ = cos²θ − sin²θ = 1 − 2sin²θ` |
+| `sin(A ± B) = sinA cosB ± cosA sinB` |
+| `tan(A + B) = (tanA + tanB)/(1 − tanA tanB)` |
+| `sin3θ = 3sinθ − 4sin³θ`, `cos3θ = 4cos³θ − 3cosθ` |
+
+### Complementary-angle shortcuts ⭐⭐⭐
+- If `A + B = 90°`: `sinA = cosB`, `tanA × tanB = 1`, `sin²A + sin²B = 1`.
+- `tan1° · tan2° · … · tan89° = 1`.
+- If `A + B = 45°`: `(1 + tanA)(1 + tanB) = 2`.
+- `sin²5° + sin²10° + … + sin²85°` (17 terms) = **8.5**.
+
+---
+
+<a id="trig-tricks"></a>
+## 11. Trigonometry – max/min & tricks ⭐⭐
+
+| Expression | Max | Min |
+|------------|-----|-----|
+| `a sinθ + b cosθ` | `√(a² + b²)` | `−√(a² + b²)` |
+| `a sin²θ + b cos²θ` (a > b) | `a` | `b` |
+| <mark>`a² tan²θ + b² cot²θ`</mark> | — | `2ab` |
+| `sinⁿθ cosⁿθ` | `(1/2)ⁿ` | — |
+
+> 💡 **θ-putting:** if the identity must hold for all θ, put θ = 45° (or 0°, 90° where defined) and check options.
+> 💡 If `sinθ + cosθ = √2`, then θ = 45°. If `secθ + tanθ = x`, then `secθ − tanθ = 1/x` and `sinθ = (x² − 1)/(x² + 1)`.
+
+---
+
+<a id="heights"></a>
+## 12. Heights & Distances ⭐
+
+```mermaid
+graph LR
+    O["Observer"] -- "horizontal distance d" --> B["Foot of tower"]
+    B -- "height h" --> T["Top of tower"]
+    O -. "line of sight, angle θ" .-> T
+```
+
+- `tanθ = h/d`. Angle of elevation from below = angle of depression from above.
+- Two angles `α`, `β` from points on the same side, distance `d` apart: `h = d · tanα · tanβ / (tanα − tanβ)`.
+- Common: 30°/60° → distances in ratio 3 : 1; 45° → height = distance.
+
+---
+
+<a id="statistics"></a>
+## 13. Statistics & Probability ⭐ (T1) ⭐⭐⭐ (T2)
+
+| Measure | Formula |
+|---------|---------|
+| Mean | `Σx/n`, grouped `Σfx/Σf` |
+| Median (odd n) | `(n + 1)/2` th term; even n: average of `n/2` and `n/2 + 1` th terms |
+| Median (grouped) | `L + [(n/2 − cf)/f] × h` |
+| Mode (grouped) | `L + [(f₁ − f₀)/(2f₁ − f₀ − f₂)] × h` |
+| Empirical relation | <mark>`Mode = 3 Median − 2 Mean`</mark> |
+| Range | max − min |
+| Variance | `Σ(x − x̄)²/n`; SD = √variance |
+| Variance of first `n` natural numbers | `(n² − 1)/12` |
+| Probability | favourable / total; `P(not A) = 1 − P(A)` |
+| Two dice | 36 outcomes; sum 7 is most likely (6/36) |
+| Cards | 52 cards, 4 suits, 12 face cards, 4 aces |
+
+> 💡 Adding a constant to every value changes the mean but **not** the SD. Multiplying by `k` multiplies both mean and SD by `k`.
+
+---
+
+<a id="strategy"></a>
+## 14. Strategy ⭐⭐⭐
+
+- Make a single **formula sheet** (this file) and revise it every day for the last 60 days.
+- Geometry: draw a rough figure for every question. Mark given values on it.
+- Trigonometry and algebra: try **value-putting** first; full solution only if values fail.
+- Mensuration: keep π as 22/7 till the end; options are usually multiples of 22 or 7.
+- Solve the **Tier 2 Geometry PYQs** chapterwise; Tier 2 geometry has the widest range (4–15 Q).
+
+---
+
+<a id="sources"></a>
+## 15. Sources
+
+- Weightage: [Guidely – SSC CGL Topic Wise Weightage](https://guidely.in/blog/ssc-cgl-topic-wise-weightage)
+- PYQ papers: [PW – SSC CGL 2025 Question Paper](https://www.pw.live/ssc/exams/ssc-cgl-2025-question-paper), [Adda247 Question Papers](https://www.adda247.com/exams/ssc/ssc-cgl-question-paper-2026/)
+- Syllabus: [Testbook – SSC CGL Syllabus](https://testbook.com/ssc-cgl-exam/syllabus)
+
+*Weightage ranges were summarised from the sources above and vary by shift.*

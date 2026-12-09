@@ -1,0 +1,396 @@
+---
+title: "SSC CGL – Computer Knowledge (Tier 2)"
+description: "Fundamentals, MS Office, shortcuts, networking, internet and security for SSC CGL Tier 2 Computer Knowledge module"
+---
+
+# 💻 SSC CGL – Computer Knowledge
+
+> **Importance legend**
+> ⭐⭐⭐ = <mark>Must-do, asked in almost every shift</mark> · ⭐⭐ = Asked often · ⭐ = Occasional
+>
+> **Where it appears:** <mark>Tier 2 only</mark> – Paper 1, Session I, Section III (Computer Knowledge Test): **20 Q, 60 marks, 15 min, −1 per wrong**. It is **qualifying** (marks not added to merit), but you must clear the minimum qualifying marks: <mark>UR 30%, OBC/EWS 25%, others 20%</mark> (as stated for CGL 2025 by [Times of India](https://timesofindia.indiatimes.com/education/news/ssc-cgl-2025-first-round-of-allocation-list-released-check-cut-offs-and-other-details-here/articleshow/130111993.cms)). It is evaluated only for candidates who clear Sections I and II.
+> Tier 1 has no separate computer section, though 0–1 GA questions sometimes touch computers.
+
+## 📑 Table of Contents
+
+| # | Topic | T2 |
+|---|-------|----|
+| 1 | [Computer Fundamentals & Generations](#fundamentals) | ⭐⭐⭐ |
+| 2 | [Hardware: CPU, Input, Output](#hardware) | ⭐⭐⭐ |
+| 3 | [Memory & Storage](#memory) | ⭐⭐⭐ |
+| 4 | [Number Systems & Data Units](#number-system) | ⭐⭐ |
+| 5 | [Software & Operating System (Windows)](#software) | ⭐⭐⭐ |
+| 6 | [MS Word](#word) | ⭐⭐⭐ |
+| 7 | [MS Excel](#excel) | ⭐⭐⭐ |
+| 8 | [MS PowerPoint](#powerpoint) | ⭐⭐ |
+| 9 | [Keyboard Shortcuts](#shortcuts) | ⭐⭐⭐ |
+| 10 | [Networking](#networking) | ⭐⭐ |
+| 11 | [Internet, Web & E-mail](#internet) | ⭐⭐⭐ |
+| 12 | [Cyber Security](#security) | ⭐⭐ |
+| 13 | [Database & SQL basics](#database) | ⭐ |
+| 14 | [Abbreviations](#abbreviations) | ⭐⭐⭐ |
+| 15 | [Data Entry Speed Test (DEST) – typing test](#dest) | ⭐⭐⭐ |
+| 16 | [Strategy](#strategy) | ⭐⭐⭐ |
+| 17 | [Sources](#sources) | |
+
+### 📊 Weightage (approx. of 20 Q)
+
+| Topic | Questions |
+|-------|-----------|
+| MS Office (Word, Excel, PowerPoint) | 2–4 |
+| Abbreviations & terminology | 2–4 |
+| Classification / fundamentals | 2–4 |
+| Hardware & peripherals | 2–4 |
+| Windows OS | 2–4 |
+| Database / SQL | 1–3 |
+| Cyber security | 1–3 |
+| Internet / web / e-mail | 1–3 |
+
+---
+
+<a id="fundamentals"></a>
+## 1. Computer Fundamentals & Generations ⭐⭐⭐
+
+| Generation | Period | Technology | Example |
+|------------|--------|------------|---------|
+| 1st | 1940–56 | <mark>Vacuum tubes</mark> | ENIAC, UNIVAC |
+| 2nd | 1956–63 | Transistors | IBM 1401 |
+| 3rd | 1964–71 | Integrated Circuits (IC) | IBM 360 |
+| 4th | 1971–present | Microprocessor (VLSI) | PCs |
+| 5th | present & future | AI, ULSI, parallel processing | |
+
+- **Father of computer:** Charles Babbage (Analytical Engine). **First programmer:** Ada Lovelace.
+- **Classification by size:** Supercomputer > Mainframe > Minicomputer > Microcomputer.
+- **By data type:** Analog, Digital, Hybrid.
+- India's first supercomputer: **PARAM 8000** (C-DAC, 1991).
+
+---
+
+<a id="hardware"></a>
+## 2. Hardware: CPU, Input, Output ⭐⭐⭐
+
+```mermaid
+flowchart LR
+    IN["Input devices: keyboard, mouse, scanner, mic"] --> CPU
+    subgraph CPU["CPU"]
+      CU["Control Unit"]
+      ALU["ALU (arithmetic & logic)"]
+      REG["Registers"]
+    end
+    CPU <--> MEM["Primary memory (RAM / ROM)"]
+    CPU --> OUT["Output devices: monitor, printer, speaker"]
+    MEM <--> SEC["Secondary storage: HDD, SSD, pen drive"]
+```
+
+| Device type | Examples |
+|-------------|----------|
+| Input | Keyboard, mouse, scanner, light pen, joystick, MICR (cheques), OCR, OMR (answer sheets), barcode reader, webcam |
+| Output | Monitor, printer, plotter, speaker, projector |
+| Both | Touch screen, modem, headset |
+
+- **Printers:** Impact (dot-matrix, daisy wheel, line) vs Non-impact (laser, inkjet, thermal).
+- **Monitor types:** CRT, LCD, LED, OLED. Resolution measured in **pixels**.
+- CPU speed measured in **Hertz (GHz)**; printer speed in **ppm/cps**.
+
+---
+
+<a id="memory"></a>
+## 3. Memory & Storage ⭐⭐⭐
+
+### Memory hierarchy (fastest → slowest)
+
+```mermaid
+flowchart TD
+    R["Registers (fastest, smallest)"] --> C["Cache memory"]
+    C --> M["Main memory – RAM"]
+    M --> S["Secondary – SSD / HDD"]
+    S --> T["Tertiary – optical disc, tape (slowest, largest)"]
+```
+
+| Memory | Key fact |
+|--------|----------|
+| RAM | <mark>Volatile</mark>; SRAM (cache, faster) and DRAM (main memory, needs refresh) |
+| ROM | Non-volatile; PROM, EPROM (UV erase), EEPROM (electrical erase) |
+| Cache | between CPU and RAM |
+| Virtual memory | part of hard disk used as RAM |
+| Flash memory | EEPROM type; pen drives, SSD |
+| BIOS | stored in ROM; runs **POST** at boot |
+
+| Storage | Capacity (typical) |
+|---------|--------------------|
+| CD | 700 MB |
+| DVD | 4.7 GB (single layer) |
+| Blu-ray | 25 GB (single layer) |
+
+---
+
+<a id="number-system"></a>
+## 4. Number Systems & Data Units ⭐⭐
+
+| System | Base | Digits |
+|--------|------|--------|
+| Binary | 2 | 0, 1 |
+| Octal | 8 | 0–7 |
+| Decimal | 10 | 0–9 |
+| Hexadecimal | 16 | 0–9, A–F |
+
+**Data units:** 1 nibble = 4 bits · 1 byte = 8 bits · 1 KB = 1024 bytes · then MB → GB → TB → PB → EB → ZB → YB (each × 1024).
+
+> 💡 Binary → decimal: `1011₂ = 8 + 0 + 2 + 1 = 11`. Group 3 bits for octal, 4 bits for hex.
+
+---
+
+<a id="software"></a>
+## 5. Software & Operating System ⭐⭐⭐
+
+| Type | Examples |
+|------|----------|
+| System software | OS, device drivers, utilities |
+| Application software | MS Office, browsers, Tally |
+| Language translators | **Compiler** (whole program at once), **Interpreter** (line by line), **Assembler** (assembly → machine) |
+| Open source | Linux, LibreOffice, Firefox |
+
+### Windows facts
+- File system: FAT32, **NTFS**. Booting: **cold** (power on) vs **warm** (restart).
+- Recycle Bin stores deleted files; **Shift + Delete** deletes permanently.
+- Task Manager: **Ctrl + Shift + Esc**. Control Panel manages settings.
+- File extensions: `.docx` Word, `.xlsx` Excel, `.pptx` PowerPoint, `.exe` executable, `.txt` Notepad, `.jpg/.png` images, `.mp3` audio, `.mp4` video, `.pdf` Adobe.
+
+---
+
+<a id="word"></a>
+## 6. MS Word ⭐⭐⭐
+
+| Feature | Detail |
+|---------|--------|
+| Default font (Office 2007+) | Calibri 11 (newer Microsoft 365: Aptos) |
+| Default file extension | `.docx` (older: `.doc`) |
+| Mail Merge | Mailings tab; merges a main document with a data source |
+| Header/Footer, Page Number | Insert tab |
+| Spelling & Grammar | Review tab, **F7** |
+| Track Changes | Review tab |
+| Margins, Orientation | Layout (Page Layout) tab |
+| Gutter | extra margin for binding |
+| Watermark | Design tab |
+| Max zoom | 500% |
+
+---
+
+<a id="excel"></a>
+## 7. MS Excel ⭐⭐⭐
+
+| Fact | Value |
+|------|-------|
+| Rows × Columns (2007+) | <mark>1,048,576 × 16,384</mark> (last column **XFD**) |
+| Intersection of row and column | Cell |
+| Default file | `.xlsx`; workbook contains worksheets |
+| Every formula starts with | `=` |
+| Absolute reference | `$A$1` (toggle with **F4**) |
+| Mixed reference | `$A1` or `A$1` |
+| Edit active cell | **F2** |
+
+### Common functions
+
+| Function | Use |
+|----------|-----|
+| `SUM`, `AVERAGE`, `MAX`, `MIN`, `COUNT` | basic aggregates |
+| `COUNTA` | counts non-empty cells |
+| `COUNTIF`, `SUMIF` | conditional count/sum |
+| `IF(condition, true, false)` | logic |
+| `VLOOKUP` / `HLOOKUP` | vertical / horizontal lookup |
+| `CONCAT` / `CONCATENATE` | join text |
+| `NOW()` / `TODAY()` | date-time / date |
+| `ROUND`, `ABS`, `SQRT`, `MOD` | maths |
+
+### Errors
+`#DIV/0!` divide by zero · `#N/A` value not available · `#NAME?` wrong function name · `#REF!` invalid cell reference · `#VALUE!` wrong data type · `####` column too narrow.
+
+---
+
+<a id="powerpoint"></a>
+## 8. MS PowerPoint ⭐⭐
+
+- File: `.pptx`. Start slideshow from beginning **F5**; from current slide **Shift + F5**.
+- Views: Normal, Slide Sorter, Notes Page, Reading View, Slide Show. <mark>Slide Master</mark> controls layout of all slides.
+- **Transition** = effect between slides; **Animation** = effect on an object within a slide.
+
+---
+
+<a id="shortcuts"></a>
+## 9. Keyboard Shortcuts ⭐⭐⭐
+
+| Shortcut | Action | Shortcut | Action |
+|----------|--------|----------|--------|
+| Ctrl + A | Select all | Ctrl + N | New |
+| Ctrl + B / I / U | Bold / Italic / Underline | Ctrl + O | Open |
+| Ctrl + C / X / V | Copy / Cut / Paste | Ctrl + P | Print |
+| Ctrl + Z / Y | Undo / Redo | Ctrl + S | Save |
+| Ctrl + F / H | Find / Replace | F12 | Save As |
+| Ctrl + E / L / R / J | Centre / Left / Right / Justify | Ctrl + K | Hyperlink |
+| Ctrl + Home / End | Start / end of document | Ctrl + Enter | Page break (Word) |
+| Alt + F4 | Close window | Alt + Tab | Switch apps |
+| Win + D | Show desktop | Win + L | Lock PC |
+| Win + E | File Explorer | F2 | Rename (Explorer) |
+| Shift + F3 | Change case (Word) | F7 | Spell check |
+| Ctrl + ; | Current date (Excel) | Ctrl + Shift + ; | Current time (Excel) |
+
+---
+
+<a id="networking"></a>
+## 10. Networking ⭐⭐
+
+| Network | Range |
+|---------|-------|
+| PAN | personal (Bluetooth) |
+| LAN | building/campus |
+| MAN | city |
+| WAN | country/world (Internet) |
+
+**Topologies:** Bus, Star (central hub; most common), Ring, Mesh (most reliable), Tree, Hybrid.
+
+### OSI model (7 layers) ⭐⭐
+
+```mermaid
+flowchart TD
+    L7["7 Application – HTTP, FTP, SMTP"] --> L6["6 Presentation – encryption, format"]
+    L6 --> L5["5 Session"]
+    L5 --> L4["4 Transport – TCP, UDP"]
+    L4 --> L3["3 Network – IP, router"]
+    L3 --> L2["2 Data Link – MAC, switch"]
+    L2 --> L1["1 Physical – cables, hub"]
+```
+> 💡 Memory (top → bottom): "**A**ll **P**eople **S**eem **T**o **N**eed **D**ata **P**rocessing".
+
+**Devices:** Hub (broadcasts), Switch (sends to MAC address), Router (connects networks, uses IP), Modem (digital ↔ analog), Gateway (connects different protocols), Repeater (boosts signal).
+
+---
+
+<a id="internet"></a>
+## 11. Internet, Web & E-mail ⭐⭐⭐
+
+| Term | Meaning |
+|------|---------|
+| WWW | invented by **Tim Berners-Lee** (1989) |
+| ARPANET | first network (1969), forerunner of the Internet |
+| URL | address of a web resource, e.g. `https://www.ssc.gov.in` |
+| DNS | converts domain name to IP address |
+| IPv4 / IPv6 | 32-bit / 128-bit address |
+| HTTP / HTTPS | web transfer / secure (SSL/TLS, port 443) |
+| FTP | file transfer |
+| SMTP | sending mail; **POP3 / IMAP** receiving mail |
+| Cookies | small files stored by websites in the browser |
+| CC / BCC | carbon copy / blind carbon copy (hidden recipients) |
+| Domains | `.com` commercial, `.org` organisation, `.gov` government, `.edu` education, `.in` India |
+
+---
+
+<a id="security"></a>
+## 12. Cyber Security ⭐⭐
+
+| Threat | Meaning |
+|--------|---------|
+| Virus | attaches to files, needs a host to spread |
+| Worm | self-replicating, spreads over networks without a host |
+| Trojan horse | looks useful, hides malicious code |
+| Ransomware | encrypts data and demands payment (e.g. WannaCry) |
+| Spyware / Keylogger | secretly records activity / keystrokes |
+| Phishing | fake e-mails/websites to steal credentials |
+| Spam | unwanted bulk e-mail |
+| DoS / DDoS | overloading a server to make it unavailable |
+
+**Protection:** Firewall (filters network traffic), antivirus, two-factor authentication, encryption, regular updates. India's agency: **CERT-In**.
+
+---
+
+<a id="database"></a>
+## 13. Database & SQL basics ⭐
+
+- **DBMS** stores data in tables; **RDBMS** uses related tables (MySQL, Oracle, MS Access).
+- Row = **tuple/record**; column = **attribute/field**.
+- **Primary key:** unique, not null. **Foreign key:** links to another table's primary key.
+- SQL commands: **DDL** (CREATE, ALTER, DROP), **DML** (SELECT, INSERT, UPDATE, DELETE), **DCL** (GRANT, REVOKE), **TCL** (COMMIT, ROLLBACK).
+
+---
+
+<a id="abbreviations"></a>
+## 14. Abbreviations ⭐⭐⭐
+
+| Abbr. | Full form | Abbr. | Full form |
+|-------|-----------|-------|-----------|
+| ALU | Arithmetic Logic Unit | HTML | HyperText Markup Language |
+| BIOS | Basic Input Output System | IP | Internet Protocol |
+| CPU | Central Processing Unit | ISP | Internet Service Provider |
+| DNS | Domain Name System | LAN | Local Area Network |
+| EEPROM | Electrically Erasable Programmable ROM | MICR | Magnetic Ink Character Recognition |
+| FTP | File Transfer Protocol | OCR | Optical Character Recognition |
+| GUI | Graphical User Interface | OMR | Optical Mark Recognition |
+| HTTP | HyperText Transfer Protocol | PDF | Portable Document Format |
+| SMTP | Simple Mail Transfer Protocol | URL | Uniform Resource Locator |
+| USB | Universal Serial Bus | VIRUS | Vital Information Resources Under Siege |
+| Wi-Fi | Wireless Fidelity | SSD | Solid State Drive |
+| CAPTCHA | Completely Automated Public Turing test to tell Computers and Humans Apart | UPS | Uninterruptible Power Supply |
+
+---
+
+<a id="dest"></a>
+## 15. Data Entry Speed Test (DEST) – typing test ⭐⭐⭐
+
+> ⚠️ <mark>DEST carries no marks, but you must pass it to be selected.</mark> It is Tier 2, Paper 1, **Session II** (called **Section IV** in the CGL 2026 notice), held on the same day after Session I. The 2025 cycle evaluated it for all posts for candidates who cleared Sections I and II.
+
+### Format
+
+| Item | Detail |
+|------|--------|
+| Task | Type a given English passage on an SSC computer |
+| Length | <mark>about 2,000 key depressions</mark> (roughly 350–400 words) |
+| Time | **15 minutes** |
+| Required speed | 8,000 key depressions per hour (= 2,000 in 15 min), about **27–30 WPM** |
+| Backspace | allowed; fixing a mistake before moving on is better than leaving it |
+| Keyboard | standard QWERTY on the exam centre's computer, no personal keyboard |
+
+### Allowed errors (CGL 2025)
+
+| Category | Max error % | Max errors in 2,000 keys |
+|----------|-------------|--------------------------|
+| UR | <mark>20%</mark> | 400 |
+| OBC / EWS | 25% | 500 |
+| Others (SC, ST, etc.) | 30% | 600 |
+
+Errors are counted against the ~2,000 key depressions of the passage. Keys you don't type before time runs out also count against you. So **finishing the passage matters as much as accuracy**.
+
+### Practice plan
+
+```mermaid
+flowchart LR
+    W1["Weeks 1–2: home-row finger placement, 15 min a day"] --> W2["Weeks 3–4: full passages, target 25 WPM"]
+    W2 --> W3["Weeks 5–6: SSC-style 15 min tests, target 35 WPM with under 5% errors"]
+    W3 --> W4["Last 2 weeks: one full DEST mock daily on an SSC/TCS-style simulator"]
+```
+
+- Practise on a **desktop keyboard**, not a laptop alone. Exam keyboards feel different.
+- Don't look at the keyboard. Keep your eyes on the passage to avoid losing your place.
+- Copy the passage **exactly**: capital letters, punctuation and spacing all count.
+- If you lose your line, find the last word you typed and continue. Don't retype whole sentences.
+- Aim for **35 WPM** in practice so exam nerves still leave you above 30.
+
+---
+
+<a id="strategy"></a>
+## 16. Strategy ⭐⭐⭐
+
+- The module is qualifying: aim for **12+ correct** of 20 safely, but skip uncertain ones (−1 each).
+- Revise this sheet plus the **SSC CGL Tier 2 computer PYQs** (2022 onwards); questions repeat heavily on shortcuts, Excel functions and abbreviations.
+- Practise on a real PC: open Word/Excel and try the shortcuts once. Memory sticks better than reading.
+
+---
+
+<a id="sources"></a>
+## 17. Sources
+
+- Weightage: [Guidely – SSC CGL Topic Wise Weightage](https://guidely.in/blog/ssc-cgl-topic-wise-weightage)
+- DEST format: [PW – SSC CGL Typing Test](https://www.pw.live/ssc/exams/ssc-cgl-typing-test), [Adda247 – SSC CGL Typing Test](https://www.adda247.com/exams/ssc/ssc-cgl-typing-test/)
+- DEST error limits and qualifying marks: [Times of India – CGL 2025 allocation](https://timesofindia.indiatimes.com/education/news/ssc-cgl-2025-first-round-of-allocation-list-released-check-cut-offs-and-other-details-here/articleshow/130111993.cms)
+- Exam pattern: [Career Power – SSC CGL Exam Pattern](https://www.careerpower.in/ssc-cgl-exam-pattern.html), [PW – SSC CGL Syllabus](https://store.pw.live/blogs/ssc-exams/ssc-cgl-syllabus-2025-for-tier-1-and-tier-2-exams)
+- PYQs: [PW – SSC CGL 2025 Question Paper](https://www.pw.live/ssc/exams/ssc-cgl-2025-question-paper)
+
+*Weightage ranges and qualifying marks vary by notification; confirm in the official notice at [ssc.gov.in](https://ssc.gov.in).*
