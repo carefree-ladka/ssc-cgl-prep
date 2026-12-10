@@ -1,0 +1,701 @@
+import {Info, Tip, Warning} from '@site/src/components/Callouts';
+
+# HCF and LCM
+
+<Info title="Exam relevance">
+HCF and LCM show up in SSC CGL Tier 1 and Tier 2 almost every year, usually as 1 to 2 direct questions. They also hide inside Time and Work, Time and Distance (circular track), Ratio, and Number System problems. The topic is formula-light and logic-heavy, so it is one of the fastest scoring areas once you recognise the question type.
+</Info>
+
+## Table of Contents
+
+1. [Basics You Must Know](#basics)
+2. [HCF: Definition and Methods](#hcf)
+3. [LCM: Definition and Methods](#lcm)
+4. [Core Formulas and Properties](#formulas)
+5. [HCF or LCM? How to Decide in 5 Seconds](#decide)
+6. [Question Types with Solved Examples](#types)
+   - [Type 1: Direct HCF and LCM](#type-1)
+   - [Type 2: Product Rule (find the other number)](#type-2)
+   - [Type 3: Ratio-based](#type-3)
+   - [Type 4: Sum or Difference given with HCF and LCM](#type-4)
+   - [Type 5: Fractions and Decimals](#type-5)
+   - [Type 6: Greatest Divisor with Remainders (HCF)](#type-6)
+   - [Type 7: Least Number with Remainders (LCM)](#type-7)
+   - [Type 8: n-digit Numbers](#type-8)
+   - [Type 9: HCF Word Problems](#type-9)
+   - [Type 10: LCM Word Problems (events that repeat)](#type-10)
+   - [Type 11: Perfect Square and Perfect Cube](#type-11)
+   - [Type 12: Powers and Algebraic Expressions](#type-12)
+   - [Type 13: Two-condition Numbers (advanced)](#type-13)
+7. [Shortcuts for the Exam Hall](#shortcuts)
+8. [Common Traps](#traps)
+9. [PYQ-style Practice Set (with answers)](#practice)
+10. [One-page Revision Sheet](#revision)
+11. [Sources and Where to Practice More](#sources)
+
+---
+
+## 1. Basics You Must Know
+
+| Term | Meaning | Example |
+| --- | --- | --- |
+| Factor | A number that divides another exactly | Factors of 12: 1, 2, 3, 4, 6, 12 |
+| Multiple | What you get by multiplying a number by 1, 2, 3, ... | Multiples of 4: 4, 8, 12, 16, ... |
+| Prime number | Exactly two factors: 1 and itself | 2, 3, 5, 7, 11, 13 |
+| Composite number | More than two factors | 4, 6, 8, 9, 12 |
+| Co-prime numbers | Their HCF is 1 (they need not be prime themselves) | 8 and 15, 14 and 25 |
+| Prime factorisation | Writing a number as a product of primes | 360 = 2³ × 3² × 5 |
+
+**Divisibility rules to speed up factorisation**
+
+| By | Rule |
+| --- | --- |
+| 2 | Last digit is even |
+| 3 | Digit sum is divisible by 3 |
+| 4 | Last two digits divisible by 4 |
+| 5 | Last digit 0 or 5 |
+| 6 | Divisible by both 2 and 3 |
+| 8 | Last three digits divisible by 8 |
+| 9 | Digit sum is divisible by 9 |
+| 11 | Difference between sum of odd-place and even-place digits is 0 or a multiple of 11 |
+
+---
+
+## 2. HCF: Definition and Methods
+
+**HCF (Highest Common Factor)**, also called **GCD (Greatest Common Divisor)** or **GCF**, is the largest number that divides every given number exactly.
+
+### Method 1: Prime factorisation
+
+Take the **common primes with the lowest power**.
+
+**Example:** HCF of 84 and 126
+
+- 84 = 2² × 3 × 7
+- 126 = 2 × 3² × 7
+- Common primes with lowest powers: 2¹, 3¹, 7¹
+- HCF = 2 × 3 × 7 = **42**
+
+### Method 2: Long division (Euclid's method)
+
+Divide the bigger number by the smaller. Then divide the divisor by the remainder. Repeat until remainder is 0. The last divisor is the HCF.
+
+**Example:** HCF of 1071 and 462
+
+```text
+1071 = 2 × 462 + 147
+ 462 = 3 × 147 + 21
+ 147 = 7 × 21  + 0      -> HCF = 21
+```
+
+### Method 3: Three or more numbers
+
+HCF(a, b, c) = HCF( HCF(a, b), c )
+
+**Example:** HCF of 36, 60, 84. HCF(36, 60) = 12. HCF(12, 84) = **12**.
+
+---
+
+## 3. LCM: Definition and Methods
+
+**LCM (Least Common Multiple)** is the smallest number that is exactly divisible by every given number.
+
+### Method 1: Prime factorisation
+
+Take **all primes that appear, with the highest power**.
+
+**Example:** LCM of 36, 60, 84
+
+- 36 = 2² × 3²
+- 60 = 2² × 3 × 5
+- 84 = 2² × 3 × 7
+- LCM = 2² × 3² × 5 × 7 = **1260**
+
+### Method 2: Common division (ladder) method
+
+Keep dividing by a prime that divides at least two of the numbers. Carry down numbers it does not divide. Stop when no two numbers share a factor. Multiply all divisors and the remaining numbers.
+
+**Example:** LCM of 12, 18, 30
+
+```text
+2 | 12  18  30
+3 |  6   9  15
+  |  2   3   5     (no common factor left)
+
+LCM = 2 × 3 × 2 × 3 × 5 = 180
+```
+
+### Method 3: Listing multiples
+
+Fine only for small numbers. Write multiples of the largest number and check the others. Useful for option-checking in the exam.
+
+---
+
+## 4. Core Formulas and Properties
+
+| # | Formula or property | Note |
+| --- | --- | --- |
+| 1 | **HCF × LCM = Product of the two numbers** | Only for **two** numbers, never for three |
+| 2 | HCF divides LCM; HCF divides every number; LCM is a multiple of every number | Use to eliminate options |
+| 3 | HCF ≤ smallest number, LCM ≥ largest number | Quick sanity check |
+| 4 | For co-prime numbers: LCM = product, HCF = 1 | Consecutive numbers are always co-prime |
+| 5 | If numbers are in ratio a : b (co-prime) with HCF h, numbers are **ha** and **hb**, LCM = **hab** | Ratio-based questions |
+| 6 | LCM of fractions = LCM of numerators ÷ HCF of denominators | Fractions in lowest terms |
+| 7 | HCF of fractions = HCF of numerators ÷ LCM of denominators | Fractions in lowest terms |
+| 8 | HCF(a, b) = HCF(a − b, b) | Why the difference trick works |
+| 9 | HCF of (aᵐ − 1) and (aⁿ − 1) = a^HCF(m, n) − 1 | Power-expression questions |
+| 10 | If LCM(x, y) = y, then x is a factor of y | Logic-type PYQs |
+
+**LCM of the first n natural numbers (worth memorising)**
+
+| LCM of | Value |
+| --- | --- |
+| 1 to 5 | 60 |
+| 1 to 6 | 60 |
+| 1 to 8 | 840 |
+| 1 to 10 | 2520 |
+| 1 to 12 | 27720 |
+
+---
+
+## 5. HCF or LCM? How to Decide in 5 Seconds
+
+| Clue words in the question | Use |
+| --- | --- |
+| greatest, largest, maximum, longest, biggest, divide equally, cut into equal pieces, distribute, tiles, equal rows, container capacity | **HCF** |
+| least, smallest, minimum, meet again, ring together, blink together, start together, "divisible by all", "multiple of" | **LCM** |
+| "leaving remainder", greatest divisor | **HCF** of (number − remainder) |
+| "leaving remainder", least number | **LCM** plus or minus something |
+
+---
+
+## 6. Question Types with Solved Examples
+
+### Type 1: Direct HCF and LCM
+
+**Q.** Find the HCF and LCM of 12 and 18.
+
+<details>
+<summary>Solution</summary>
+
+12 = 2² × 3 and 18 = 2 × 3².
+
+HCF = 2 × 3 = **6**. LCM = 2² × 3² = **36**.
+
+Check: 6 × 36 = 216 = 12 × 18. ✓
+
+</details>
+
+### Type 2: Product Rule (find the other number)
+
+If HCF, LCM and one number are given, **other number = (HCF × LCM) ÷ given number**.
+
+**Q.** The HCF of two numbers is 12 and their LCM is 840. If one number is 60, find the other.
+
+<details>
+<summary>Solution</summary>
+
+Other = (12 × 840) ÷ 60 = 10080 ÷ 60 = **168**.
+
+Check: 60 = 2² × 3 × 5, 168 = 2³ × 3 × 7. HCF = 2² × 3 = 12 ✓. LCM = 2³ × 3 × 5 × 7 = 840 ✓.
+
+</details>
+
+**Q.** The LCM and HCF of three numbers are 420 and 4. If one number is 12, find the other two. *(Adda247 SSC CGL set, reworded)*
+
+<details>
+<summary>Solution</summary>
+
+Every number is a multiple of 4, so write them as 4x. One number is 4 × 3.
+The LCM 420 = 2² × 3 × 5 × 7 must contain a 7 and a 5, which 12 does not supply. So the other two numbers must bring 5 and 7 in. Test 28 and 60:
+
+- 12 = 2² × 3, 28 = 2² × 7, 60 = 2² × 3 × 5
+- HCF = 2² = 4 ✓, LCM = 2² × 3 × 5 × 7 = 420 ✓
+
+Answer: **28 and 60**.
+
+</details>
+
+### Type 3: Ratio-based
+
+Numbers in ratio a : b, HCF h gives numbers ha and hb, and LCM = h × a × b (for co-prime a, b).
+
+**Q.** Two numbers are in the ratio 3 : 4 and their LCM is 240. Find the numbers.
+
+<details>
+<summary>Solution</summary>
+
+LCM = h × 3 × 4 = 12h = 240, so h = 20.
+Numbers: 3 × 20 = **60** and 4 × 20 = **80**. Check: LCM(60, 80) = 240 ✓.
+
+</details>
+
+**Q.** Three numbers are in the ratio 2 : 3 : 4 and their HCF is 5. Find the LCM.
+
+<details>
+<summary>Solution</summary>
+
+Numbers: 10, 15, 20. For three terms, use **LCM of the ratio terms**, not their product.
+LCM of 2, 3, 4 = 12, so LCM = 5 × 12 = **60**.
+
+Check: LCM(10, 15, 20) = 60 ✓. (Product 2 × 3 × 4 = 24 would give the wrong answer 120.)
+
+</details>
+
+### Type 4: Sum or Difference given with HCF and LCM
+
+Let numbers be ha and hb with a, b co-prime. Use the sum (or difference) to get a + b, and the product rule to get ab. Then find a and b.
+
+**Q.** Two numbers have HCF 18 and LCM 540. Their sum is 198. Find the numbers. *(Adda247 SSC CGL set, reworded)*
+
+<details>
+<summary>Solution</summary>
+
+Numbers: 18a and 18b.
+
+- Sum: 18(a + b) = 198, so a + b = 11
+- Product: 18a × 18b = 18 × 540, so ab = 30
+
+a + b = 11 and ab = 30 gives a = 5, b = 6.
+Numbers: **90 and 108**.
+
+Check: 90 = 2 × 3² × 5, 108 = 2² × 3³. HCF = 2 × 3² = 18 ✓. LCM = 2² × 3³ × 5 = 540 ✓.
+
+</details>
+
+### Type 5: Fractions and Decimals
+
+**Q.** Find the HCF and LCM of 2/3, 8/9 and 16/81.
+
+<details>
+<summary>Solution</summary>
+
+Numerators: 2, 8, 16. Denominators: 3, 9, 81.
+
+- HCF = HCF(2, 8, 16) ÷ LCM(3, 9, 81) = 2 ÷ 81 = **2/81**
+- LCM = LCM(2, 8, 16) ÷ HCF(3, 9, 81) = 16 ÷ 3 = **16/3**
+
+Check: (16/3) ÷ (16/81) = 27, a whole number ✓.
+
+</details>
+
+**Q.** Find the HCF and LCM of 0.63, 1.05 and 2.1.
+
+<details>
+<summary>Solution</summary>
+
+Make decimals equal in places: 0.63, 1.05, 2.10. Remove the decimal: 63, 105, 210.
+
+- HCF(63, 105, 210) = 21
+- LCM(63, 105, 210) = 2 × 3² × 5 × 7 = 630
+
+Put the decimal back (2 places): HCF = **0.21**, LCM = **6.30**.
+
+</details>
+
+### Type 6: Greatest Divisor with Remainders (HCF)
+
+| Situation | Required greatest number |
+| --- | --- |
+| Divides a, b, c leaving **same remainder r** (r given) | HCF of (a − r), (b − r), (c − r) |
+| Divides a, b, c leaving **same remainder** (r not given) | HCF of the **differences** (a − b), (b − c) |
+| Divides a, b, c leaving remainders r₁, r₂, r₃ | HCF of (a − r₁), (b − r₂), (c − r₃) |
+
+**Q.** Find the greatest number that divides 85, 133 and 205 leaving the same remainder in each case.
+
+<details>
+<summary>Solution</summary>
+
+Differences: 133 − 85 = 48 and 205 − 133 = 72.
+HCF(48, 72) = **24**.
+
+Check: 85 = 3 × 24 + 13, 133 = 5 × 24 + 13, 205 = 8 × 24 + 13. Same remainder 13 ✓.
+
+</details>
+
+**Q.** Find the greatest number that divides 245 and 1029 leaving remainders 5 and 4 respectively.
+
+<details>
+<summary>Solution</summary>
+
+245 − 5 = 240 and 1029 − 4 = 1025.
+240 = 2⁴ × 3 × 5 and 1025 = 5² × 41. HCF = **5**.
+
+</details>
+
+**Q.** Greatest number that divides 61, 97 and 133 leaving remainder 1 each time?
+
+<details>
+<summary>Solution</summary>
+
+60, 96, 132. HCF = **12**.
+
+</details>
+
+### Type 7: Least Number with Remainders (LCM)
+
+| Situation | Required least number |
+| --- | --- |
+| Leaves **same remainder r** with every divisor | LCM + r |
+| Leaves remainders r₁, r₂, ... and (divisor − remainder) is the **same constant k** | LCM − k |
+| Divisible by all after adding x | LCM − x |
+| Divisible by all after subtracting x | LCM + x |
+| Exactly divisible | LCM |
+
+**Q.** Least number which leaves remainder 5 when divided by 6, 8 and 12?
+
+<details>
+<summary>Solution</summary>
+
+LCM(6, 8, 12) = 24. Number = 24 + 5 = **29**.
+
+</details>
+
+**Q.** Least number which when divided by 8, 12 and 15 leaves remainders 3, 7 and 10 respectively?
+
+<details>
+<summary>Solution</summary>
+
+8 − 3 = 5, 12 − 7 = 5, 15 − 10 = 5. The constant is k = 5.
+LCM(8, 12, 15) = 120. Number = 120 − 5 = **115**.
+
+Check: 115 = 14 × 8 + 3, 115 = 9 × 12 + 7, 115 = 7 × 15 + 10 ✓.
+
+</details>
+
+**Q.** Find the least number which when increased by 7 is divisible by 12, 16 and 18.
+
+<details>
+<summary>Solution</summary>
+
+LCM(12, 16, 18) = 144. Number = 144 − 7 = **137**.
+
+</details>
+
+### Type 8: n-digit Numbers
+
+1. Find the LCM.
+2. Divide the **smallest** n-digit number (or the **largest**) by the LCM and note the remainder.
+3. Greatest n-digit: subtract the remainder. Smallest n-digit: add (LCM − remainder).
+4. If a fixed remainder r is also required, add r at the end.
+
+**Q.** Find the greatest and the least 4-digit numbers divisible by 12, 15 and 20.
+
+<details>
+<summary>Solution</summary>
+
+LCM = 60.
+
+- Greatest: 9999 ÷ 60 leaves remainder 39. 9999 − 39 = **9960**.
+- Least: 1000 ÷ 60 leaves remainder 40. 1000 + (60 − 40) = **1020**.
+
+</details>
+
+**Q.** Greatest 4-digit number which leaves remainder 3 when divided by 12, 15 and 20?
+
+<details>
+<summary>Solution</summary>
+
+From above, the greatest 4-digit multiple of 60 is 9960. Add the remainder: 9960 + 3 = **9963**.
+
+</details>
+
+### Type 9: HCF Word Problems
+
+Pattern: something is **cut, packed, arranged or distributed into equal parts of maximum size**.
+
+| Situation | What HCF gives |
+| --- | --- |
+| Cutting ropes or rods of different lengths into equal longest pieces | Length of each piece |
+| Largest square tile for a rectangular floor | Side of the tile |
+| Maximum number of students or boys for equal distribution | Number of groups |
+| Largest container to measure several quantities exactly | Capacity |
+
+**Q.** Ropes of length 48 m, 72 m and 120 m are cut into pieces of equal, greatest possible length. Find the length of each piece and the total pieces.
+
+<details>
+<summary>Solution</summary>
+
+HCF(48, 72, 120) = 24 m.
+Pieces: 48/24 + 72/24 + 120/24 = 2 + 3 + 5 = **10 pieces of 24 m**.
+
+</details>
+
+**Q.** A room is 624 cm long and 416 cm wide. It is to be paved with identical square tiles of the largest possible size. How many tiles are needed?
+
+<details>
+<summary>Solution</summary>
+
+HCF(624, 416) = 208 cm (624 − 416 = 208, and 416 = 2 × 208).
+Tiles = (624 ÷ 208) × (416 ÷ 208) = 3 × 2 = **6**.
+
+Shortcut: number of tiles = (length ÷ HCF) × (breadth ÷ HCF).
+
+</details>
+
+**Q.** 198 chips and 330 toffees are distributed among the maximum number of boys, each getting the same number of chips and the same number of toffees. How many chips does each boy get? *(Adda247 SSC CGL set)*
+
+<details>
+<summary>Solution</summary>
+
+HCF(198, 330) = 66, so there are 66 boys.
+Chips each = 198 ÷ 66 = **3** (and toffees each = 330 ÷ 66 = 5).
+
+</details>
+
+**Q.** A farmer plants 121 apple, 154 banana and 198 mango trees in equal rows, with only one kind of tree in a row. Find the minimum number of rows. *(Adda247 SSC CGL set)*
+
+<details>
+<summary>Solution</summary>
+
+Fewest rows means most trees per row = HCF(121, 154, 198) = 11.
+Rows = 121/11 + 154/11 + 198/11 = 11 + 14 + 18 = **43**.
+
+</details>
+
+### Type 10: LCM Word Problems (events that repeat)
+
+Pattern: several things **start together and repeat at different intervals**. They next coincide after the **LCM** of the intervals.
+
+**Q.** Four bells toll at intervals of 6, 8, 12 and 18 seconds. They toll together at 9:00:00 AM. When will they next toll together, and how many times will they toll together in one hour (including the start)?
+
+<details>
+<summary>Solution</summary>
+
+LCM(6, 8, 12, 18) = 2³ × 3² = 72 s.
+
+- Next together: 9:00:00 + 72 s = **9:01:12 AM**
+- In 1 hour: 3600 ÷ 72 = 50, so **50 + 1 = 51 times** counting the one at 9:00.
+
+</details>
+
+**Q.** Red, blue and yellow lights blink every 12, 15 and 20 seconds. All blink at 12:00:00 PM. When do they next blink together? *(Adda247 SSC CGL set, reworded)*
+
+<details>
+<summary>Solution</summary>
+
+LCM(12, 15, 20) = 60 s. Next together at **12:01:00 PM**.
+
+</details>
+
+**Q.** Traffic lights at three crossings change every 48 s, 72 s and 108 s. If they change together at 8:00 AM, when will they next change together?
+
+<details>
+<summary>Solution</summary>
+
+48 = 2⁴ × 3, 72 = 2³ × 3², 108 = 2² × 3³. LCM = 2⁴ × 3³ = 432 s = 7 min 12 s.
+Next at **8:07:12 AM**.
+
+</details>
+
+**Q.** Three runners take 12, 18 and 30 minutes to complete one round of a circular track. They start together at 6:00 AM. When will they meet again at the starting point?
+
+<details>
+<summary>Solution</summary>
+
+LCM(12, 18, 30) = 180 min = 3 hours. They meet at **9:00 AM**.
+
+</details>
+
+### Type 11: Perfect Square and Perfect Cube
+
+1. Find the LCM and its prime factorisation.
+2. **Perfect square**: make every power even.
+3. **Perfect cube**: make every power a multiple of 3.
+
+**Q.** Smallest perfect square divisible by 6, 10, 15 and 30? *(Adda247 SSC CGL set)*
+
+<details>
+<summary>Solution</summary>
+
+LCM = 30 = 2 × 3 × 5. Every prime has power 1, so multiply by 2 × 3 × 5 = 30.
+Answer: 30 × 30 = **900**.
+
+</details>
+
+**Q.** Smallest number divisible by 12, 18 and 30 that is (a) a perfect square, (b) a perfect cube.
+
+<details>
+<summary>Solution</summary>
+
+LCM = 2² × 3² × 5 = 180.
+
+- (a) Only 5 has an odd power. Multiply by 5: 180 × 5 = **900** = 30².
+- (b) Need powers 3, 3, 3. Multiply by 2 × 3 × 5² = 150: 180 × 150 = **27000** = 30³.
+
+</details>
+
+### Type 12: Powers and Algebraic Expressions
+
+Key property: **HCF of (aᵐ − 1) and (aⁿ − 1) = a^HCF(m, n) − 1**.
+
+**Q.** Find the HCF of 2¹² − 1 and 2¹⁸ − 1.
+
+<details>
+<summary>Solution</summary>
+
+HCF(12, 18) = 6. Answer = 2⁶ − 1 = **63**.
+
+Check: 2¹² − 1 = 4095 = 3² × 5 × 7 × 13 and 2¹⁸ − 1 = 262143 = 3³ × 7 × 19 × 73. HCF = 3² × 7 = 63 ✓.
+
+</details>
+
+Other useful moves:
+
+- Factor out common terms first: 4²⁹ − 16 = 16(4²⁷ − 1).
+- For polynomials, factorise each and take the common factor with the lowest power (HCF) or all factors with the highest power (LCM).
+
+### Type 13: Two-condition Numbers (advanced)
+
+**Q.** Find the smallest number which leaves remainder 1 when divided by 2, 3, 4, 5 or 6, and is exactly divisible by 7.
+
+<details>
+<summary>Solution</summary>
+
+LCM(2, 3, 4, 5, 6) = 60. Numbers leaving remainder 1: 60k + 1 = 61, 121, 181, 241, 301, ...
+Test each for divisibility by 7: 61 no, 121 no, 181 no, 241 no, 301 = 7 × 43 yes.
+
+Answer: **301**.
+
+</details>
+
+---
+
+## 7. Shortcuts for the Exam Hall
+
+1. **Use the options.** For an HCF question, the answer must divide every given number. For an LCM question, it must be divisible by every given number. This kills two or three options in seconds.
+2. **Difference trick.** HCF(a, b) = HCF(a − b, b). Great for large numbers like 1071 and 462.
+3. **Same remainder means differences.** Never subtract the remainder when the question says "same remainder" and does not give it.
+4. **Constant gap means LCM − k.** Compute (divisor − remainder) for each pair. If all equal k, the answer is LCM − k.
+5. **Two numbers only for the product rule.** Do not apply HCF × LCM = product to three numbers.
+6. **Ratio questions.** Convert the ratio to actual numbers with HCF h, then LCM = h × LCM of the ratio terms.
+7. **Tiles.** Count = (L ÷ HCF) × (B ÷ HCF). No need to compute areas.
+8. **Time questions.** Convert everything to seconds first, find the LCM, then convert back.
+9. **Memorise** LCM of 1 to 10 = 2520, since many "divisible by all of 1 to 10" style questions reduce to it.
+
+---
+
+## 8. Common Traps
+
+:::warning Watch out
+- **LCM + r versus LCM − k**: "same remainder" gives plus; "same gap" gives minus. Read twice.
+- **Counting events**: "how many times in an hour" includes the starting moment only if the question says they start together and asks for total times. Decide whether to add 1.
+- **Units**: converting minutes and seconds wrongly is the top cause of lost marks in bell and light questions.
+- **Fractions**: reduce each fraction to lowest terms before using the numerator and denominator rules.
+- **Decimals**: equalise decimal places, remove the point, compute, then restore the point.
+- **Co-prime does not mean prime**: 8 and 15 are co-prime though neither is prime.
+- **Square or cube questions**: do the perfect-square step on the **LCM**, not on the original numbers.
+:::
+
+---
+
+## 9. PYQ-style Practice Set (with answers)
+
+:::note About these questions
+Q1 to Q10 follow question patterns published in SSC CGL question banks (Adda247, PW and others) and have been reworded for these notes. For the original exam papers and memory-based questions with year tags, use the links in the [Sources](#sources) section. Try each one in under 60 seconds.
+:::
+
+**Q1.** Find the HCF of 408 and 544, and then their LCM.
+
+**Q2.** The LCM of three numbers is 420 and their HCF is 4. If one number is 12, find the other two.
+
+**Q3.** Find the greatest number that divides 187, 233 and 279 leaving the same remainder each time.
+
+**Q4.** If LCM(A, B) = B and LCM(B, C) = C, what is LCM(A, B, C)?
+
+**Q5.** The HCF of two numbers is 18, their LCM is 540 and their sum is 198. Find the numbers.
+
+**Q6.** A rectangular floor measures 525 cm by 700 cm. How many of the largest possible square tiles are needed to cover it?
+
+**Q7.** Find the smallest perfect square divisible by 6, 10, 15 and 30.
+
+**Q8.** A number leaves remainders 2, 3 and 4 when divided by 4, 5 and 6. Find the least such number.
+
+**Q9.** Find the least number which when divided by 20, 25, 35 and 40 leaves remainders 14, 19, 29 and 34 respectively.
+
+**Q10.** Two numbers have HCF 50 and LCM 1000. Which pair is possible: (150, 250), (200, 250) or (50, 100)?
+
+**Bonus Tier 2 style**
+
+**Q11.** The LCM of two numbers is 2310 and their HCF is 30. If one number is 330, find the other.
+
+**Q12.** Three numbers are in ratio 3 : 4 : 5 and their LCM is 2400. Find their HCF.
+
+**Q13.** Find the HCF of 2¹⁵ − 1 and 2²⁵ − 1.
+
+**Q14.** Four bells ring at intervals of 5, 6, 8 and 12 minutes and ring together at 10:00 AM. When do they next ring together?
+
+**Q15.** Greatest 5-digit number which leaves remainder 4 when divided by 6, 9 and 15.
+
+<details>
+<summary>Answers with solutions</summary>
+
+**A1.** 408 = 2³ × 3 × 17, 544 = 2⁵ × 17. HCF = 2³ × 17 = **136**. LCM = (408 × 544) ÷ 136 = **1632**.
+
+**A2.** **28 and 60.** (HCF 4, LCM 2² × 3 × 5 × 7 = 420 with 12.)
+
+**A3.** Differences 46 and 46, so HCF = **46**.
+
+**A4.** A divides B and B divides C, so A divides C. LCM = **C**.
+
+**A5.** **90 and 108.** (a + b = 11, ab = 30.)
+
+**A6.** HCF(525, 700) = 175. Tiles = 3 × 4 = **12**.
+
+**A7.** LCM = 30, multiply by 30, so **900**.
+
+**A8.** Gap is 2 each time. LCM(4, 5, 6) = 60. Number = 60 − 2 = **58**.
+
+**A9.** Gap = 6 each time. LCM(20, 25, 35, 40) = 2³ × 5² × 7 = 1400. Number = 1400 − 6 = **1394**.
+
+**A10.** **(200, 250).** 200 = 50 × 4, 250 = 50 × 5, LCM = 50 × 4 × 5 = 1000, HCF = 50. (150, 250) has LCM 750; (50, 100) has LCM 100.
+
+**A11.** Other = (30 × 2310) ÷ 330 = 69300 ÷ 330 = **210**. Check: HCF(330, 210) = 30 ✓, LCM = 2310 ✓.
+
+**A12.** LCM = h × LCM(3, 4, 5) = 60h = 2400, so h = **40**.
+
+**A13.** HCF(15, 25) = 5. Answer = 2⁵ − 1 = **31**.
+
+**A14.** LCM(5, 6, 8, 12) = 120 min = 2 hours. Next at **12:00 noon**.
+
+**A15.** LCM(6, 9, 15) = 90. 99999 ÷ 90 = 1111 remainder 9 (90 × 1111 = 99990). Greatest multiple = 99990. Add 4: **99994**.
+
+</details>
+
+---
+
+## 10. One-page Revision Sheet
+
+| Topic | Remember |
+| --- | --- |
+| HCF | Common primes, **lowest** power |
+| LCM | All primes, **highest** power |
+| Product rule | HCF × LCM = a × b (two numbers only) |
+| Fractions | LCM = LCM(num) ÷ HCF(den). HCF = HCF(num) ÷ LCM(den) |
+| Ratio a : b, HCF h | Numbers ha, hb. LCM = hab |
+| Same remainder, unknown | HCF of differences |
+| Different remainders (greatest divisor) | HCF of (number − remainder) |
+| Same remainder r (least number) | LCM + r |
+| Same gap k (least number) | LCM − k |
+| Greatest n-digit divisible by LCM | Largest n-digit minus its remainder |
+| Perfect square or cube | Fix powers of the LCM |
+| (aᵐ − 1), (aⁿ − 1) | a^HCF(m, n) − 1 |
+| Bells, lights, tracks | LCM of intervals |
+| Tiles, ropes, groups | HCF |
+
+---
+
+## 11. Sources and Where to Practice More
+
+Content structure, question patterns and sample questions were gathered from the following public resources and then rewritten and re-verified for these notes. Use them to practise original PYQs with year tags.
+
+- Adda247, [SSC CGL HCF and LCM Questions with Detailed Solutions](https://www.adda247.com/questions/ssc-cgl-hcf-and-lcm-questions--139585)
+- Physics Wallah, [SSC HCF LCM Questions and PDF](https://www.pw.live/ssc/exams/ssc-hcf-lcm-questions)
+- Physics Wallah, [SSC GD LCM and HCF: Concepts, Formulas, Tricks](https://www.pw.live/ssc/exams/ssc-gd-lcm-and-hcf)
+- Oliveboard, [LCM and HCF Questions, Types and Short Tricks](https://www.oliveboard.in/blog/lcm-and-hcf-questions)
+- Unacademy, [LCM and HCF: Previous Year Questions (CGL Tier 2 based video lessons)](https://unacademy.com/lesson/previous-year-questions-on-lcm-hcf-part-1/57W1FR57)
+- SATHEE (IIT Kanpur), [Railway exams topic-wise practice: LCM and HCF](https://rrb.iitk.ac.in/sathee-railway-exams/student-corner/topic-wise-practice/mathematics/lcm-hcf)
+
+:::tip Practice plan
+Day 1: read sections 1 to 5. Day 2: Types 1 to 5 plus Q1 to Q5. Day 3: Types 6 to 8 plus Q6 to Q10. Day 4: Types 9 to 13 plus the bonus set. Day 5: timed set of 20 PYQs from the links above, then log every mistake against the trap list.
+:::
