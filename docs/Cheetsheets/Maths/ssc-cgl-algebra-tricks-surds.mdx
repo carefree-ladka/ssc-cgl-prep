@@ -1,0 +1,492 @@
+# Algebra Tricks, Surds and Indices
+
+## Table of Contents
+
+1. [What to Expect in the Exam](#1-what-to-expect-in-the-exam)
+2. [The Reciprocal Pair Master Formulas](#2-the-reciprocal-pair-master-formulas)
+3. [Reverse and Step Down Moves](#3-reverse-and-step-down-moves)
+4. [Coefficient Versions](#4-coefficient-versions)
+5. [Special Values of k](#5-special-values-of-k)
+6. [Question Types with Solved Examples](#6-question-types-with-solved-examples)
+   - [6.1 Direct Square and Cube](#61-direct-square-and-cube)
+   - [6.2 Given the Difference Form](#62-given-the-difference-form)
+   - [6.3 Given the Squared Form](#63-given-the-squared-form)
+   - [6.4 Root Form](#64-root-form)
+   - [6.5 Expressions Reducible by Dividing by x](#65-expressions-reducible-by-dividing-by-x)
+   - [6.6 When x Is a Surd](#66-when-x-is-a-surd)
+   - [6.7 Ratio and Equation Forms](#67-ratio-and-equation-forms)
+   - [6.8 Higher Powers Ladder](#68-higher-powers-ladder)
+   - [6.9 Sign Check for the Difference](#69-sign-check-for-the-difference)
+7. [Three Variable Identities](#7-three-variable-identities)
+8. [Two Variable Cube Tricks](#8-two-variable-cube-tricks)
+9. [Surds Basic Rules](#9-surds-basic-rules)
+10. [Rationalisation](#10-rationalisation)
+11. [Square Root of a Surd Expression](#11-square-root-of-a-surd-expression)
+12. [Comparing Surds](#12-comparing-surds)
+13. [Indices Laws and Exponential Equations](#13-indices-laws-and-exponential-equations)
+14. [Fractional Power Patterns with Root x](#14-fractional-power-patterns-with-root-x)
+15. [Infinite Root Series](#15-infinite-root-series)
+16. [Simplification Speed Tricks](#16-simplification-speed-tricks)
+17. [Common Mistakes](#17-common-mistakes)
+18. [Sources](#18-sources)
+
+---
+
+## 1. What to Expect in the Exam
+
+| Topic | How often (as reported online) | Difficulty |
+|---|---|---|
+| Algebraic identities and elementary surds | About 2 questions per Tier 1 paper (past-year listings) | Easy to medium |
+| Reciprocal pair (x + 1/x) questions | At least one in most Tier 1 sets | Easy if formulas are memorised |
+| Cube identity with a, b, c | Repeated across 2023 Tier 1 shifts | Easy |
+| Surds and indices | 1 to 2 questions in CGL and CHSL | Easy |
+| Algebra in Tier 2 | More and trickier, same formulas | Medium |
+
+**Time target:** 45 to 60 seconds per question. The formulas below make most of these a 20 second job.
+
+---
+
+## 2. The Reciprocal Pair Master Formulas
+
+**Case A. Given x + 1/x = k**
+
+| Find | Formula |
+|---|---|
+| x² + 1/x² | `k² − 2` |
+| x³ + 1/x³ | `k³ − 3k` |
+| x⁴ + 1/x⁴ | `(k² − 2)² − 2` |
+| x⁶ + 1/x⁶ | `(k³ − 3k)² − 2` |
+| x − 1/x | `±√(k² − 4)` |
+| x² − 1/x² | `±k√(k² − 4)` |
+| x³ − 1/x³ | `±(k² − 1)√(k² − 4)` |
+
+**Case B. Given x − 1/x = m**
+
+| Find | Formula |
+|---|---|
+| x² + 1/x² | `m² + 2` |
+| x³ − 1/x³ | `m³ + 3m` |
+| x⁴ + 1/x⁴ | `(m² + 2)² − 2` |
+| x + 1/x | `±√(m² + 4)` |
+| x³ + 1/x³ | `±(m² + 1)√(m² + 4)` |
+
+**Memory aid:**
+- Plus form: squares **subtract** 2, cubes subtract 3k.
+- Minus form: squares **add** 2, cubes add 3m.
+- Square both sides to move from one form to the other.
+
+**Values to memorise** (k = x + 1/x; columns are the powers):
+
+| k | x + 1/x | x² + 1/x² | x³ + 1/x³ | x⁴ + 1/x⁴ | x⁵ + 1/x⁵ | x⁶ + 1/x⁶ |
+|---|---|---|---|---|---|---|
+| 3 | 3 | 7 | 18 | 47 | 123 | 322 |
+| 4 | 4 | 14 | 52 | 194 | 724 | 2702 |
+| 5 | 5 | 23 | 110 | 527 | 2525 | 12098 |
+| 6 | 6 | 34 | 198 | 1154 | 6726 | 39202 |
+| 7 | 7 | 47 | 322 | 2207 | 15127 | 103682 |
+
+---
+
+## 3. Reverse and Step Down Moves
+
+Questions often give a higher power and ask for a lower one.
+
+- From x² + 1/x² = s: `x + 1/x = ±√(s + 2)` and `x − 1/x = ±√(s − 2)`.
+- From x⁴ + 1/x⁴ = s: first `x² + 1/x² = √(s + 2)`, then step down again.
+- From x³ + 1/x³ = t: solve `k³ − 3k = t` by testing small values 2, 3, 4, 5 (t = 18 gives k = 3, t = 110 gives k = 5).
+
+**Example:** x⁴ + 1/x⁴ = 47, find x + 1/x.
+
+1. x² + 1/x² = √(47 + 2) = 7
+2. x + 1/x = √(7 + 2) = 3
+
+**Reality check:** for real x, `x + 1/x` is at least 2 or at most −2, and `x² + 1/x²` is always at least 2. So at each step square root of the square form is taken as positive.
+
+---
+
+## 4. Coefficient Versions
+
+If `px + q/x = k`, then the product of the two terms is `pq`, so:
+
+> **p²x² + q²/x² = k² − 2pq**
+
+| Given | Find | Working | Answer |
+|---|---|---|---|
+| 3x + 1/(3x) = 5 | 9x² + 1/(9x²) | 25 − 2 | 23 |
+| 3x + 1/(3x) = 5 | 27x³ + 1/(27x³) | 125 − 15 | 110 |
+| 3x + 2/x = 7 | 9x² + 4/x² | 49 − 2(3)(2) | 37 |
+
+**Trick for mismatched forms:** convert to the form y + 1/y by naming a term y.
+
+**Example:** x/5 + 5/x = −2, find x³.
+- Let y = x/5, so y + 1/y = −2, which gives y = −1.
+- Then x = −5 and **x³ = −125**.
+
+**Example:** x − 5 + 1/x = 0. Move 5 across: `x + 1/x = 5`.
+
+---
+
+## 5. Special Values of k
+
+| Given | What follows |
+|---|---|
+| x + 1/x = 2 | x = 1, so every power sum is 2 |
+| x + 1/x = −2 | x = −1, even powers give 2, odd powers give −2 |
+| x + 1/x = 1 | x² + 1/x² = −1, x³ = −1, x⁶ = 1 |
+| x + 1/x = −1 | x² + 1/x² = −1, x³ = 1 |
+| x + 1/x = √2 | x² + 1/x² = 0, so x⁴ = −1 and x⁸ = 1 |
+| x + 1/x = √3 | x² + 1/x² = 1, x³ + 1/x³ = 0, so **x⁶ = −1** and x¹² = 1 |
+| x + 1/x = 0 | x² = −1 (not real) |
+
+**Quadratic links:**
+- x² − x + 1 = 0 gives x + 1/x = 1 and x³ = −1.
+- x² + x + 1 = 0 gives x + 1/x = −1 and x³ = 1.
+
+**Example (reported pattern):** x + 1/x = √3, find x¹⁸ + x¹² + x⁶ + 1.
+- x⁶ = −1, so the value is (−1)³ + (−1)² + (−1) + 1 = −1 + 1 − 1 + 1 = **0**.
+
+**Example (reported pattern):** (x + 1/x)² = 3, find x⁶ + 1/x⁶.
+- x² + 1/x² = 3 − 2 = 1, and cubing: x⁶ + 1/x⁶ + 3(1) = 1, so the answer is **−2**.
+
+---
+
+## 6. Question Types with Solved Examples
+
+### 6.1 Direct Square and Cube
+
+**Type:** given x + 1/x = k, find x² + 1/x² or x³ + 1/x³.
+
+- x + 1/x = 6 gives x² + 1/x² = 36 − 2 = **34**.
+- x + 1/x = 5 gives x³ + 1/x³ = 125 − 15 = **110**.
+
+### 6.2 Given the Difference Form
+
+**Type:** given x − 1/x = m.
+
+- x − 1/x = 2 gives x² + 1/x² = 4 + 2 = **6**.
+- x − 1/x = 3 gives x³ − 1/x³ = 27 + 9 = **36**.
+
+### 6.3 Given the Squared Form
+
+**Type:** x² + 1/x² = s with a condition on x.
+
+**Example (Tier 1 July 2023 pattern):** x² + 1/x² = 7 and 0 < x < 1, find x² − 1/x².
+
+1. (x − 1/x)² = 7 − 2 = 5 and (x + 1/x)² = 7 + 2 = 9, so x + 1/x = 3.
+2. For 0 < x < 1, x is less than 1/x, so x − 1/x = −√5.
+3. x² − 1/x² = (x − 1/x)(x + 1/x) = **−3√5**.
+
+### 6.4 Root Form
+
+**Type:** √x + 1/√x = k, find x + 1/x. Square it: `x + 1/x = k² − 2`.
+
+- √x + 1/√x = 4 gives x + 1/x = **14** (reported in SSC CGL Tier 2, Jan 2026).
+- Cube root form: if x^(1/3) + x^(−1/3) = 3, then `x + 1/x = 3³ − 3(3) = 18`.
+
+### 6.5 Expressions Reducible by Dividing by x
+
+**Rule:** divide numerator and denominator by x (or x²) so that only x + 1/x or x − 1/x remains.
+
+| Given | Expression | Working | Answer |
+|---|---|---|---|
+| x + 1/x = 5 | x / (x² + x + 1) | 1 / (x + 1/x + 1) = 1/6 | 1/6 |
+| x + 1/x = 5 | (x² − x + 1) / x | x + 1/x − 1 | 4 |
+| x + 1/x = 5 | (x⁴ + x² + 1) / x² | x² + 1 + 1/x² = 23 + 1 | 24 |
+| x + 1/x = √13 | 3x / (x² − 1) | 3 / (x − 1/x), and (x − 1/x)² = 13 − 4 = 9 | ±1 |
+
+The last one is a reported Tier 1 question (16 Oct 2026, Shift 3). The sign depends on the condition on x: with no condition, both signs are possible.
+
+### 6.6 When x Is a Surd
+
+**Rule:** if x = a + √b and a² − b = 1, then **1/x = a − √b**, so x + 1/x = 2a.
+
+| x | 1/x | x + 1/x | x² + 1/x² |
+|---|---|---|---|
+| 2 + √3 | 2 − √3 | 4 | 14 |
+| 3 + 2√2 | 3 − 2√2 | 6 | 34 |
+| 5 + 2√6 | 5 − 2√6 | 10 | 98 |
+| 7 − 4√3 | 7 + 4√3 | 14 | 194 |
+| √5 + 2 | √5 − 2 | 2√5 | 18 |
+
+**Ratio form:** if x = (√a + √b) / (√a − √b), then:
+
+> **x + 1/x = 2(a + b) / (a − b)**
+
+Example: x = (√3 + √2) / (√3 − √2) gives x + 1/x = 2(5)/1 = 10 and x² + 1/x² = **98** (this pattern appeared in the 16 Oct 2026 Shift 3 paper).
+
+### 6.7 Ratio and Equation Forms
+
+**Ratio:** if (x + 1/x) : (x − 1/x) = p : q, then (x² + 1) / (x² − 1) = p/q, so:
+
+> **x² = (p + q) / (p − q)**
+
+- Ratio 5 : 3 gives x² = 8/2 = 4, so **x = ±2**.
+
+**Equation:** x + 1/x = c + 1/c means **x = c or x = 1/c**.
+
+**Quadratic:** x² − 5x + 1 = 0, divide by x: x + 1/x = 5, then use Section 2.
+
+### 6.8 Higher Powers Ladder
+
+Let `uₙ = xⁿ + 1/xⁿ`. Then:
+
+> **uₙ₊₁ = k · uₙ − uₙ₋₁**, with u₀ = 2 and u₁ = k
+
+For k = 3: 2, 3, 7, 18, 47, 123, 322, **843** (x⁷ + 1/x⁷).
+
+Also: `x⁸ + 1/x⁸ = (x⁴ + 1/x⁴)² − 2`. For k = 3 this is 47² − 2 = 2207.
+
+### 6.9 Sign Check for the Difference
+
+- If x > 0, then x + 1/x is positive.
+- If x > 1, then x − 1/x is positive; if 0 < x < 1, it is negative.
+- If no condition is given, keep ± and see which options match.
+
+---
+
+## 7. Three Variable Identities
+
+> **a³ + b³ + c³ − 3abc = (a + b + c)(a² + b² + c² − ab − bc − ca)**
+>
+> **= ½ (a + b + c) [(a − b)² + (b − c)² + (c − a)²]**
+
+Let s = a + b + c and q = ab + bc + ca. Then:
+- a² + b² + c² = `s² − 2q`
+- a³ + b³ + c³ − 3abc = `s(s² − 3q)`
+
+**Triggers:**
+- If a + b + c = 0, then **a³ + b³ + c³ = 3abc**.
+- If a = b = c, the expression is 0.
+- a² + b² + c² = ab + bc + ca means a = b = c.
+- (a + b + c)² = 3(ab + bc + ca) means a = b = c, so the expression is 0.
+
+| Given | Find | Working | Answer |
+|---|---|---|---|
+| a + b + c = 12, a² + b² + c² = 50 | a³ + b³ + c³ − 3abc | q = (144 − 50)/2 = 47, then 12 × (50 − 47) | 36 |
+| a + b + c = 11, ab + bc + ca = 17 | a³ + b³ + c³ − 3abc | 11 × (121 − 51) | 770 |
+| Expression = 405, (a−b)² + (b−c)² + (c−a)² = 54 | a + b + c | ½ × s × 54 = 405 | 15 |
+| a = 99, b = 100, c = 101 | a³ + b³ + c³ − 3abc | ½ × 300 × (1 + 1 + 4) | 900 |
+| x² + y² + z² = 133, xy + yz + zx = 114, xyz = 216 | x³ + y³ + z³ | s = 19, then 3 × 216 + 19 × 19 | 1009 |
+
+**Consecutive numbers:** for n − 1, n, n + 1 the expression equals **9n**.
+
+**Zero-sum trick:**
+- x = 2.35, y = 6.17, z = 8.52: here x + y = z, so x³ + y³ − z³ + 3xyz = **0**.
+- (x − y) + (y − z) + (z − x) = 0, so `(x−y)³ + (y−z)³ + (z−x)³ = 3(x−y)(y−z)(z−x)`.
+- Using the line above, `[(x²−y²)³ + (y²−z²)³ + (z²−x²)³] / [(x−y)³ + (y−z)³ + (z−x)³] = (x+y)(y+z)(z+x)`.
+
+**Shift trick:** if p³ + q³ + r³ − 3pqr = 4 and a = q + r, b = r + p, c = p + q, then a³ + b³ + c³ − 3abc = **8** (the value doubles).
+
+---
+
+## 8. Two Variable Cube Tricks
+
+Let s = a + b and p = ab.
+
+| Want | Formula |
+|---|---|
+| a² + b² | `s² − 2p` |
+| a³ + b³ | `s³ − 3ps` |
+| a³ − b³ (with d = a − b) | `d³ + 3pd` |
+| (a + b)² − (a − b)² | `4ab` |
+
+- a + b = 7, ab = 10: a³ + b³ = 343 − 210 = **133**.
+- 3x + 2y = 10 and 2xy = 7, find 3x − 2y: (3x − 2y)² = 100 − 4(3x)(2y) = 100 − 12(2xy) = 100 − 84 = 16, so **4** (when positive).
+- a = 17, b = 13: a³ − b³ − 3a²b + 3ab² is exactly (a − b)³ = 4³ = **64**.
+- a + b = 5: (a − 3) + (b − 2) = 0, so (a − 3)⁷ + (b − 2)⁷ = **0** (odd power, terms are opposites).
+
+---
+
+## 9. Surds Basic Rules
+
+| Rule | Example |
+|---|---|
+| √a × √b = √(ab) | √2 × √8 = 4 |
+| √a / √b = √(a/b) | √18 / √2 = 3 |
+| (√a)² = a | (2√5)² = 20 |
+| a√b × c√d = ac√(bd) | 2√3 × 3√2 = 6√6 |
+| p√a + q√a = (p + q)√a | 2√3 + 12√3 = 14√3 |
+| ⁿ√a = a^(1/n) | ³√27 = 3 |
+| ⁿ√a × ⁿ√b = ⁿ√(ab) | ³√4 × ³√2 = 2 |
+| ᵐ√(ⁿ√a) = ᵐⁿ√a | √(³√a) = ⁶√a |
+| (√a + √b)² = a + b + 2√(ab) | (√5 + √2)² = 7 + 2√10 |
+| (√a + √b)(√a − √b) = a − b | (√7 + √3)(√7 − √3) = 4 |
+
+**Always first pull out perfect squares:**
+- √18 = 3√2 and √48 + √12 = 4√3 + 2√3 = **6√3** (reported in a CGL 2024 Tier 1 memory-based list).
+- ³√54 = ³√27 × ³√2 = 3 ³√2.
+
+**Mixed to pure:** 3√2 = √18.
+
+**Like surds** have the same irrational part and can be added; √2 + √3 cannot be added.
+
+---
+
+## 10. Rationalisation
+
+| Denominator | Multiply top and bottom by | New denominator |
+|---|---|---|
+| √a | √a | a |
+| a + √b | a − √b | a² − b |
+| √a + √b | √a − √b | a − b |
+| ³√a | ³√(a²) | a |
+
+- 5/√8 = 5√8/8 = **5√2/4**
+- 1/(2 + √3) = **2 − √3**
+- 1/(√5 − 2) = **√5 + 2**
+
+**Telescoping pattern:**
+
+> 1/(√n + √(n+1)) = √(n+1) − √n
+
+So 1/(√1+√2) + 1/(√2+√3) + … + 1/(√8+√9) = √9 − √1 = **2**.
+
+---
+
+## 11. Square Root of a Surd Expression
+
+**Method:** to simplify √(a ± 2√b), find two numbers m and n with **m + n = a** and **m × n = b**. Then the answer is √m ± √n (bigger first).
+
+| Expression | Rewrite | m, n | Answer |
+|---|---|---|---|
+| √(8 − 2√15) | already 2√15 | 5, 3 | √5 − √3 |
+| √(5 + 2√6) | already 2√6 | 3, 2 | √3 + √2 |
+| √(7 + 4√3) | 4√3 = 2√12 | 4, 3 | 2 + √3 |
+| √(11 − 6√2) | 6√2 = 2√18 | 9, 2 | 3 − √2 |
+
+**Squares worth recognising:**
+
+| Expression | Square |
+|---|---|
+| (2 + √3)² | 7 + 4√3 |
+| (3 + 2√2)² | 17 + 12√2 |
+| (√5 + √2)² | 7 + 2√10 |
+| (√3 − 1)² | 4 − 2√3 |
+| (2√2 + 1)² | 9 + 4√2 |
+
+---
+
+## 12. Comparing Surds
+
+**Method:** make the roots the same by taking the LCM of the indices, then compare the numbers inside.
+
+- √3 vs ³√4: LCM = 6, so compare 3³ = 27 with 4² = 16. **√3 is larger.**
+- Order √3, ³√4, ⁴√5: raise to power 12 to get 3⁶ = 729, 4⁴ = 256, 5³ = 125. So **√3 > ³√4 > ⁴√5**.
+
+**Quick facts:**
+- Among roots of the form ⁿ√n, the largest is **³√3** (about 1.442). Then √2 = ⁴√4 (1.414), then ⁵√5 (1.380).
+- Differences of consecutive square roots shrink: √7 − √6 is smaller than √6 − √5, because each equals 1 over a larger sum.
+
+---
+
+## 13. Indices Laws and Exponential Equations
+
+| Law | Formula |
+|---|---|
+| Product | aᵐ × aⁿ = aᵐ⁺ⁿ |
+| Quotient | aᵐ / aⁿ = aᵐ⁻ⁿ |
+| Power of power | (aᵐ)ⁿ = aᵐⁿ |
+| Power of product | (ab)ⁿ = aⁿbⁿ |
+| Zero and negative | a⁰ = 1 and a⁻ⁿ = 1/aⁿ |
+| Fractional | a^(m/n) = ⁿ√(aᵐ) |
+| Same base | aˣ = aʸ means x = y |
+| Same power | aˣ = bˣ means a = b |
+
+**Method:** write both sides with the same base, then equate the powers.
+
+- 3ˣ = 81 = 3⁴, so x = **4**.
+- 16^(3/4) × 8^(2/3) = 2³ × 2² = **32**.
+- 2⁵ × 2³ / 2⁶ = 2² = **4**.
+- 2ⁿ + 2ⁿ = 2ⁿ⁺¹ and 3ⁿ + 3ⁿ + 3ⁿ = 3ⁿ⁺¹.
+
+**Famous patterns:**
+- If 2ˣ = 3ʸ = 6ᶻ, then **1/x + 1/y = 1/z**.
+- The cyclic product is always 1: `(xᵃ/xᵇ)^(a+b) × (xᵇ/xᶜ)^(b+c) × (xᶜ/xᵃ)^(c+a) = x^(a²−b²+b²−c²+c²−a²) = x⁰ = 1`.
+
+---
+
+## 14. Fractional Power Patterns with Root x
+
+| Expression | Simplified |
+|---|---|
+| √x × √x | x |
+| √x × (1/√x) | 1 |
+| 1/√x | x^(−1/2), or rationalised √x / x |
+| x × √x | x^(3/2) |
+| (√x)³ | x√x |
+| √x × ³√x | x^(5/6) |
+| √x / ³√x | x^(1/6) = ⁶√x |
+| √(x√x) | x^(3/4) |
+| √(x√(x√x)) | x^(7/8) |
+
+**Pattern:** with n nested square roots the power is (2ⁿ − 1) / 2ⁿ.
+
+**Square forms:**
+- (√x + 1/√x)² = x + 1/x + 2
+- (√x − 1/√x)² = x + 1/x − 2
+- x^(3/2) + x^(−3/2) = k³ − 3k, where k = √x + 1/√x
+
+**Examples:**
+- √x × ³√x / ⁶√x = x^(1/2 + 1/3 − 1/6) = **x^(2/3)**.
+- √x + 1/√x = 3 gives x + 1/x = 7, then x² + 1/x² = **47**.
+
+---
+
+## 15. Infinite Root Series
+
+| Series | Value |
+|---|---|
+| √(x√(x√(x…))) | x |
+| ³√(x ³√(x ³√(x…))) | √x (general ⁿ: x^(1/(n−1))) |
+| √(p + √(p + √(p + …))) | (1 + √(1 + 4p)) / 2 |
+| √(p − √(p − √(p − …))) | (−1 + √(1 + 4p)) / 2 |
+
+**Shortcut for p = n(n + 1):** the plus series equals **n + 1** and the minus series equals **n**.
+
+| p | Plus series | Minus series |
+|---|---|---|
+| 2 | 2 | 1 |
+| 6 | 3 | 2 |
+| 12 | 4 | 3 |
+| 20 | 5 | 4 |
+| 30 | 6 | 5 |
+| 42 | 7 | 6 |
+
+Examples: √(12√(12√(12…))) = 12, √(30 + √(30 + …)) = 6, √(20 − √(20 − …)) = 4.
+
+---
+
+## 16. Simplification Speed Tricks
+
+- **Spot the square:** 0.3 × 0.3 + 0.03 × 0.03 − 0.6 × 0.03 = (0.3 − 0.03)² = 0.27² = **0.0729**.
+- **Spot the square root of decimals:** the root has half as many decimal places. √0.0729 = 0.27 and √0.0016 = 0.04.
+- **Difference of squares:** (3 + √2)(3 − √2) = 9 − 2 = 7.
+- **Nearby squares:** 99² = (100 − 1)² and 101² = (100 + 1)².
+- **Recurring decimals:** convert to fractions first (see the Number System cheatsheet, Section 1.9).
+- **Estimate when options are far apart:** use √2 = 1.414, √3 = 1.732, √5 = 2.236.
+- **BODMAS:** brackets first, then orders (powers and roots), then division and multiplication, then addition and subtraction.
+
+---
+
+## 17. Common Mistakes
+
+- Using k² + 2 for the plus form (it is k² − 2) or k² − 2 for the minus form (it is m² + 2).
+- Dropping the ± in x − 1/x = ±√(k² − 4) when no condition is given.
+- Adding unlike surds: √2 + √3 is not √5.
+- Writing √(a + b) = √a + √b. It is not.
+- Using the wrong conjugate while rationalising (the sign must be flipped).
+- In √(a ± 2√b), forgetting that m × n must equal b, not 2b.
+- Forgetting that x + 1/x must be at least 2 or at most −2 for real x.
+
+---
+
+## 18. Sources
+
+Patterns and formulas were cross-checked against:
+
+- PW: SSC CGL Maths Algebra, Surds and Indices and Number System pages (pw.live/ssc)
+- Adda247: SSC CGL Algebra questions and Indices and Surds study notes (adda247.com)
+- Question banks with past-paper listings: Prepp, Careers360, Examside (SSC CGL Tier I 2023, Tier 1 2025 and 2026, Tier 2 Jan 2026)
+- Practice material: Oliveboard, SATHEE (IIT Kanpur), PrepGrind, SpeedMath
+
+"Reported pattern" means the question type appears in these online listings; always verify with the official answer key. Drishti IAS focuses on GS and current affairs, so it is not a Maths source here.
